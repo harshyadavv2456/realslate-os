@@ -26328,5 +26328,952 @@
     "lng": 83.2200109
   },
   "adarshnagar_visakhapatnam": null,
-  "pedaganayada_visakhapatnam": null
+  "pedaganayada_visakhapatnam": null,
+  "nesbit road_mumbai": {
+    "lat": 18.9681782,
+    "lng": 72.8327491
+  },
+  "khar_mumbai": {
+    "lat": 19.0682411,
+    "lng": 72.8400412
+  },
+  "nahar amrit shakti_mumbai": {
+    "lat": 19.1049242,
+    "lng": 72.8985884
+  },
+  "masjid bandar_mumbai": {
+    "lat": 18.9534472,
+    "lng": 72.839132
+  },
+  "kashigaon_mumbai": null,
+  "ghatla_mumbai": {
+    "lat": 19.0517387,
+    "lng": 72.9103117
+  },
+  "panch bawadi_mumbai": null,
+  "gandhi nagar vikhroli west_mumbai": {
+    "lat": 19.1244546,
+    "lng": 72.9253123
+  },
+  "koldongri vile parle east_mumbai": null,
+  "premier residencies_mumbai": {
+    "lat": 19.0783001,
+    "lng": 72.8858166
+  },
+  "natwar nagar_mumbai": {
+    "lat": 19.130319,
+    "lng": 72.8505689
+  },
+  "gamadia colony_mumbai": {
+    "lat": 18.9683253,
+    "lng": 72.8128234
+  },
+  "best colony chembur east_mumbai": null,
+  "ekta nagar kandivali west_mumbai": {
+    "lat": 19.2124326,
+    "lng": 72.8380298
+  },
+  "mangolpuri new_delhi ncr": null,
+  "harit vihar new_delhi ncr": null,
+  "samta vihar new_delhi ncr": null,
+  "vikas kunj vikaspuri new_delhi ncr": null,
+  "bindapur new_delhi ncr": {
+    "lat": 28.6100313,
+    "lng": 77.0694153
+  },
+  "badarpur new_delhi ncr": {
+    "lat": 28.5223153,
+    "lng": 77.2922684
+  },
+  "ishwar colony kalyan vihar new_delhi ncr": null,
+  "block b naraina industrial area phase 2 new_delhi ncr": null,
+  "block j shyam vihar phase 1 new_delhi ncr": null,
+  "khera kalan new_delhi ncr": null,
+  "vipin garden extension new_delhi ncr": null,
+  "block c moti nagar new_delhi ncr": {
+    "lat": 28.664416,
+    "lng": 77.1438651
+  },
+  "sector 19b dwarka new_delhi ncr": null,
+  "block b raja garden new_delhi ncr": null,
+  "block h kirti nagar new_delhi ncr": null,
+  "block h bali nagar new_delhi ncr": null,
+  "brij puri new_delhi ncr": null,
+  "rampura industrial area new_delhi ncr": null,
+  "azad nagar delhi cantonment new_delhi ncr": null,
+  "mubarakpur dabas main road new_delhi ncr": null,
+  "jawahar park khanpur new_delhi ncr": null,
+  "aya nagar new_delhi ncr": {
+    "lat": 28.471209,
+    "lng": 77.1289138
+  },
+  "ak gopalan colony_bangalore": null,
+  "3rd cross_bangalore": {
+    "lat": 12.943533,
+    "lng": 77.4877216
+  },
+  "mahanidhi redidency_bangalore": null,
+  "doddamavalli_bangalore": null,
+  "yelenahalli_bangalore": {
+    "lat": 12.8646227,
+    "lng": 77.6081639
+  },
+  "rv vidyaniketan_bangalore": {
+    "lat": 12.9475727,
+    "lng": 77.5742037
+  },
+  "duo marvel layout_bangalore": {
+    "lat": 13.1168587,
+    "lng": 77.5730703
+  },
+  "bsm extension_bangalore": null,
+  "jayanagar 9th block_bangalore": {
+    "lat": 12.9189992,
+    "lng": 77.5921272
+  },
+  "hennur bande road_bangalore": {
+    "lat": 13.0367624,
+    "lng": 77.6409616
+  },
+  "cauvery colony_bangalore": {
+    "lat": 12.9521802,
+    "lng": 77.5146605
+  },
+  "meesaganahalli_bangalore": {
+    "lat": 13.1639606,
+    "lng": 77.6698303
+  },
+  "bidaraguppe_bangalore": {
+    "lat": 12.8060574,
+    "lng": 77.7862873
+  },
+  "shivananda nagar vijayanagar_bangalore": null,
+  "ganapathihalli_bangalore": {
+    "lat": 12.9170687,
+    "lng": 77.3963977
+  },
+  "s v garuda_bangalore": null,
+  "khb colony basaveshwar nagar_bangalore": null,
+  "bendiganahalli_bangalore": {
+    "lat": 13.0683794,
+    "lng": 77.7582582
+  },
+  "huskur road_bangalore": {
+    "lat": 12.8105646,
+    "lng": 77.6848045
+  },
+  "vinayak layout_bangalore": null,
+  "ramamurthy nagar extension_bangalore": {
+    "lat": 12.995811,
+    "lng": 77.5663291
+  },
+  "essel gardens_bangalore": null,
+  "manjunatha lay out_bangalore": null,
+  "sarvobhogam nagar_bangalore": null,
+  "lingarajapuram_bangalore": {
+    "lat": 13.0093949,
+    "lng": 77.6267881
+  },
+  "hal 3rd stage extension_bangalore": null,
+  "new bamboo bazaar_bangalore": {
+    "lat": 12.9925945,
+    "lng": 77.605951
+  },
+  "d group layout_bangalore": {
+    "lat": 12.9777008,
+    "lng": 77.4987763
+  },
+  "amam enclave layout_bangalore": null,
+  "swimming pool extension_bangalore": {
+    "lat": 12.9995765,
+    "lng": 77.5746989
+  },
+  "kodigehali_bangalore": null,
+  "iggalur_bangalore": {
+    "lat": 12.781144,
+    "lng": 77.7014486
+  },
+  "siddeshwar layout_bangalore": null,
+  "futurity homes_bangalore": null,
+  "shivanandhi orchids_bangalore": null,
+  "ittangur_bangalore": {
+    "lat": 12.88154,
+    "lng": 77.7892434
+  },
+  "cholur palya_bangalore": null,
+  "bandaramanahalli_bangalore": null,
+  "mulbaglu_bangalore": null,
+  "jeevanahalli cox town_bangalore": {
+    "lat": 12.9954832,
+    "lng": 77.6239259
+  },
+  "jayanna layout rr nagar_bangalore": null,
+  "kodathi gate_bangalore": {
+    "lat": 12.8965674,
+    "lng": 77.7201192
+  },
+  "lingapura_bangalore": {
+    "lat": 12.7623143,
+    "lng": 77.6771375
+  },
+  "narasipura_bangalore": {
+    "lat": 12.9768697,
+    "lng": 77.4944419
+  },
+  "dandupalya_bangalore": null,
+  "chokkanhalli main road_bangalore": null,
+  "kotiganahalli_bangalore": null,
+  "kumaraswamy layout stage 2_bangalore": {
+    "lat": 12.9150398,
+    "lng": 77.5678879
+  },
+  "gummanahalli harohalli_bangalore": null,
+  "kolathur_bangalore": null,
+  "anjanapura main road_bangalore": {
+    "lat": 12.8828023,
+    "lng": 77.5660836
+  },
+  "block 6th anjanapura_bangalore": {
+    "lat": 12.8536761,
+    "lng": 77.5518358
+  },
+  "ilyas nagar kumaraswamy layout_bangalore": null,
+  "krishna garden incity layout_bangalore": null,
+  "karishma hills_bangalore": {
+    "lat": 12.8886141,
+    "lng": 77.5338176
+  },
+  "block 1st narayana nagar_bangalore": {
+    "lat": 12.9151039,
+    "lng": 77.5846993
+  },
+  "vrushabhavathi nagar_bangalore": null,
+  "madiwala btm layout_bangalore": {
+    "lat": 12.9119973,
+    "lng": 77.614822
+  },
+  "ramanashree california gardens layout_bangalore": null,
+  "oraiyan groups_bangalore": null,
+  "turkaguda_hyderabad": null,
+  "badangpet road_hyderabad": {
+    "lat": 17.3383467,
+    "lng": 78.5222127
+  },
+  "sv nagar cherlapalli_hyderabad": null,
+  "sai ram nagar colony dharmapuri colony_hyderabad": {
+    "lat": 17.4208674,
+    "lng": 78.5644225
+  },
+  "sbh colony lb nagar_hyderabad": {
+    "lat": 17.3459952,
+    "lng": 78.5480553
+  },
+  "indira nagar ramanthapur_hyderabad": {
+    "lat": 17.3954677,
+    "lng": 78.5399924
+  },
+  "sikh road_hyderabad": {
+    "lat": 17.4623392,
+    "lng": 78.4907843
+  },
+  "mamidipalli_hyderabad": null,
+  "jai bharat nagar_hyderabad": {
+    "lat": 17.5036299,
+    "lng": 78.3864025
+  },
+  "venkatagiri_hyderabad": {
+    "lat": 17.4331269,
+    "lng": 78.4212974
+  },
+  "budhera_hyderabad": null,
+  "jillelaguda road_hyderabad": {
+    "lat": 17.3376801,
+    "lng": 78.5322366
+  },
+  "musarambagh_hyderabad": {
+    "lat": 17.3710728,
+    "lng": 78.5119483
+  },
+  "mallapur balapur_hyderabad": null,
+  "bholakpur_hyderabad": {
+    "lat": 17.4191997,
+    "lng": 78.4949035
+  },
+  "sri sai nagar madhapur_hyderabad": {
+    "lat": 17.4426228,
+    "lng": 78.3854703
+  },
+  "dabeerpura south_hyderabad": {
+    "lat": 17.3726263,
+    "lng": 78.4932724
+  },
+  "izzathnagar_hyderabad": {
+    "lat": 17.4673177,
+    "lng": 78.3782807
+  },
+  "kowkoor main road_hyderabad": {
+    "lat": 17.5255853,
+    "lng": 78.5360979
+  },
+  "yella reddy guda_hyderabad": {
+    "lat": 17.4349108,
+    "lng": 78.4378621
+  },
+  "chandapur narayankhed ct_hyderabad": null,
+  "prashanth nagar opp jpn nagar miyapur_hyderabad": null,
+  "brindavan colony nizampet_hyderabad": {
+    "lat": 17.5036299,
+    "lng": 78.3864025
+  },
+  "timmaypalli_hyderabad": null,
+  "mazidpur_hyderabad": null,
+  "new shamsheer gunj road_hyderabad": null,
+  "vikas nagar dilsukh nagar_hyderabad": null,
+  "radha swamy colony sikh road_hyderabad": null,
+  "moulali_hyderabad": {
+    "lat": 17.4676861,
+    "lng": 78.5534095
+  },
+  "mokila road_hyderabad": null,
+  "ktr colony venkatraya nagar_hyderabad": null,
+  "himayatnagar moinabad_hyderabad": null,
+  "padmasri hills_hyderabad": null,
+  "turkapally_hyderabad": {
+    "lat": 17.5417939,
+    "lng": 78.5167095
+  },
+  "shirdi enclave badangpet_hyderabad": null,
+  "chintalmet_hyderabad": {
+    "lat": 17.3498405,
+    "lng": 78.4218874
+  },
+  "hyderabad vijayawada highway_hyderabad": null,
+  "majeedpur_hyderabad": null,
+  "it park/ sez for rent in siddiq nagar hitech city_hyderabad": null,
+  "aliabad_hyderabad": {
+    "lat": 17.34563,
+    "lng": 78.4726799
+  },
+  "gopal nagar gokul enclave_hyderabad": null,
+  "sainathapuram_hyderabad": null,
+  "prashanth nagar colony kondapur_hyderabad": null,
+  "shapur nagar_hyderabad": {
+    "lat": 17.5173373,
+    "lng": 78.4450956
+  },
+  "isb road_hyderabad": {
+    "lat": 17.4258153,
+    "lng": 78.3406474
+  },
+  "p anantharam_hyderabad": null,
+  "nfc nagar_hyderabad": {
+    "lat": 17.493049,
+    "lng": 78.40946
+  },
+  "moosapet narsapur_hyderabad": null,
+  "shree kiran enclave_hyderabad": null,
+  "isnapur indira karan road_hyderabad": null,
+  "hothi b_hyderabad": null,
+  "peddakanjerla_hyderabad": null,
+  "triveni nagar kanchan bagh_hyderabad": null,
+  "athreya puram_chennai": null,
+  "whites road_chennai": {
+    "lat": 13.0566721,
+    "lng": 80.2580704
+  },
+  "pulicat_chennai": {
+    "lat": 13.4176606,
+    "lng": 80.3166702
+  },
+  "chindatripet_chennai": {
+    "lat": 13.0741921,
+    "lng": 80.2699089
+  },
+  "dargah colony_chennai": null,
+  "north boag road_chennai": null,
+  "t.nagar_chennai": {
+    "lat": 13.0385946,
+    "lng": 80.2335793
+  },
+  "river view colony ambedkar nagar_chennai": null,
+  "gandhi nagar east tambaram_chennai": {
+    "lat": 12.9230677,
+    "lng": 80.1451116
+  },
+  "thendral nagar east_chennai": null,
+  "koovathor_chennai": null,
+  "sector a anna nagar west extension_chennai": null,
+  "minjur .. neithavoyal_chennai": null,
+  "pothur_chennai": {
+    "lat": 13.1614045,
+    "lng": 80.1544489
+  },
+  "it park/ sez for rent in egmore_chennai": null,
+  "jalahalli village_chennai": null,
+  "perumattunallur_chennai": null,
+  "semencheri metro station_chennai": null,
+  "dr.thirumurthy nagar_chennai": {
+    "lat": 13.0544861,
+    "lng": 80.2465838
+  },
+  "mannurpet_chennai": {
+    "lat": 13.0951449,
+    "lng": 80.1834214
+  },
+  "mahalakshmi nagar iyyappanthangal_chennai": null,
+  "annai nagar korattur_chennai": {
+    "lat": 13.1246538,
+    "lng": 80.2014491
+  },
+  "sector number 26 nigdi_pune": null,
+  "gurudatta nagar sanaswadi_pune": null,
+  "katraj satara road_pune": {
+    "lat": 18.4659622,
+    "lng": 73.8581774
+  },
+  "mahadev wadi mohammed wadi_pune": null,
+  "navalakh umbre_pune": null,
+  "indira nagar_pune": {
+    "lat": 18.4687483,
+    "lng": 73.8639307
+  },
+  "chinchwade nagar_pune": null,
+  "sqgar height balaji nagar pune satara rd_pune": null,
+  "rihe_pune": null,
+  "mulashi maharashtra india_pune": null,
+  "judges court road_kolkata": {
+    "lat": 22.5242448,
+    "lng": 88.3350991
+  },
+  "rn guha road_kolkata": null,
+  "sanjib pally_kolkata": null,
+  "chandpur vedic village_kolkata": null,
+  "anandloke apartment_kolkata": null,
+  "ward number 85_kolkata": null,
+  "chandi ghosh road_kolkata": {
+    "lat": 22.4787019,
+    "lng": 88.35166
+  },
+  "uchhepota_kolkata": null,
+  "ce block action area i_kolkata": {
+    "lat": 22.5758538,
+    "lng": 88.4586199
+  },
+  "burul_kolkata": {
+    "lat": 22.3649422,
+    "lng": 88.1135326
+  },
+  "barasat road_kolkata": {
+    "lat": 22.7644776,
+    "lng": 88.4091063
+  },
+  "panditiya road_kolkata": {
+    "lat": 22.521926,
+    "lng": 88.3573648
+  },
+  "subhas pally dankuni_kolkata": null,
+  "harish nagar_kolkata": null,
+  "surya nagar colony_kolkata": {
+    "lat": 22.4731752,
+    "lng": 88.3601356
+  },
+  "balitikuri_kolkata": null,
+  "barrackpore kalyani expressway_kolkata": null,
+  "kalyani expressway_kolkata": {
+    "lat": 22.6833533,
+    "lng": 88.4171623
+  },
+  "west raipur_kolkata": null,
+  "swiss park_kolkata": {
+    "lat": 22.5043139,
+    "lng": 88.3486225
+  },
+  "vidyasagar colony_kolkata": {
+    "lat": 22.4770918,
+    "lng": 88.3697392
+  },
+  "anjana appartment_ahmedabad": null,
+  "dhamatwan_ahmedabad": {
+    "lat": 22.9569349,
+    "lng": 72.7237456
+  },
+  "timba_ahmedabad": null,
+  "shreenand villa_ahmedabad": null,
+  "rangjyot society parvati nagar_ahmedabad": null,
+  "shahibaug_ahmedabad": {
+    "lat": 23.0556364,
+    "lng": 72.5965538
+  },
+  "bilasiya_ahmedabad": null,
+  "thakkarbapanagar_ahmedabad": null,
+  "fatehpura gam_ahmedabad": null,
+  "umiya nagar arbudanagar_ahmedabad": null,
+  "jay ambe nagar_ahmedabad": {
+    "lat": 23.6007767,
+    "lng": 72.3806226
+  },
+  "krupal pathshala_ahmedabad": null,
+  "gayatri nagar chandlodiya_ahmedabad": null,
+  "daxini society_ahmedabad": null,
+  "abhishek society_ahmedabad": null,
+  "lodariyal_ahmedabad": null,
+  "pachgaon_gurgaon": null,
+  "budhera_gurgaon": null,
+  "faridabad gurgaon road_gurgaon": {
+    "lat": 28.4431012,
+    "lng": 77.1223262
+  },
+  "samaspur village_gurgaon": {
+    "lat": 28.426803,
+    "lng": 77.0659832
+  },
+  "farrukh nagar panchgaon road_gurgaon": null,
+  "harsaru_gurgaon": {
+    "lat": 28.4382985,
+    "lng": 76.9307249
+  },
+  "bptp astaire gardens_gurgaon": null,
+  "basai road_gurgaon": {
+    "lat": 28.4645841,
+    "lng": 76.9828171
+  },
+  "rail vihar sector 47_gurgaon": {
+    "lat": 28.428121,
+    "lng": 77.0381003
+  },
+  "pocket b sector 71_noida": null,
+  "investors aashiyana_noida": null,
+  "sec-72_noida": {
+    "lat": 28.6114861,
+    "lng": 77.3777821
+  },
+  "plot-c2_noida": {
+    "lat": 28.5706333,
+    "lng": 77.3272147
+  },
+  "sector 15_noida": {
+    "lat": 28.5827979,
+    "lng": 77.3102221
+  },
+  "profzone infratech pvt ltd_noida": null,
+  "noida 140a_noida": {
+    "lat": 28.519666,
+    "lng": 77.3775144
+  },
+  "shree hitech city near jewar airport_noida": null,
+  "sector 30 block b_noida": {
+    "lat": 28.6098448,
+    "lng": 77.3436408
+  },
+  "sector 18 waves gold_noida": null,
+  "block e sector 41_noida": null,
+  "sector-88 block-ac_noida": null,
+  "bhakti mandir_thane": null,
+  "kolsewadi beyond_thane": null,
+  "yellow tree housing society shahapur asangaon_thane": null,
+  "apposite walikar hospital_thane": null,
+  "thane badlapur east_thane": null,
+  "veer savarkar nagar lokmanya nagar_thane": {
+    "lat": 19.206348,
+    "lng": 72.952068
+  },
+  "ambarnath_thane": {
+    "lat": 19.2015607,
+    "lng": 73.2004771
+  },
+  "raghunath nagar_thane": {
+    "lat": 19.2171711,
+    "lng": 73.1514496
+  },
+  "nisarg residency_navi mumbai": null,
+  "vashi turbhe road_navi mumbai": {
+    "lat": 19.0868905,
+    "lng": 73.0032927
+  },
+  "ashoka complex chs ltd_navi mumbai": null,
+  "khairane midc_navi mumbai": {
+    "lat": 19.0956699,
+    "lng": 73.0167249
+  },
+  "sector 17 kharghar_navi mumbai": null,
+  "shil phata_navi mumbai": {
+    "lat": 19.1108804,
+    "lng": 73.0031362
+  },
+  "a block_navi mumbai": {
+    "lat": 19.1266112,
+    "lng": 73.0141228
+  },
+  "sector 48a seawoods_navi mumbai": {
+    "lat": 19.015633,
+    "lng": 73.0170641
+  },
+  "mosare_navi mumbai": null,
+  "near hotel aishwarya_navi mumbai": null,
+  "siroli_ghaziabad": null,
+  "satpura apartment_ghaziabad": null,
+  "rawli muradnagar_ghaziabad": null,
+  "sector 4a vasundhara_ghaziabad": {
+    "lat": 28.6643905,
+    "lng": 77.3830369
+  },
+  "d block nandgram_ghaziabad": null,
+  "subhash tyagi market_ghaziabad": null,
+  "garima garden_ghaziabad": null,
+  "krishna apartments_ghaziabad": null,
+  "rampark loni dehat_ghaziabad": null,
+  "dadri_ghaziabad": {
+    "lat": 28.569538,
+    "lng": 77.4282442
+  },
+  "jagatpura_chandigarh": null,
+  "rose petal housing society_chandigarh": null,
+  "punjab 14090_chandigarh": {
+    "lat": 30.7573002,
+    "lng": 76.8067372
+  },
+  "daud nagar_lucknow": null,
+  "dubagga road_lucknow": null,
+  "nizampur_lucknow": null,
+  "kalli poorab_lucknow": null,
+  "vinay nagar_lucknow": {
+    "lat": 26.8551978,
+    "lng": 81.0050306
+  },
+  "sarsawan_lucknow": null,
+  "sikrauri_lucknow": null,
+  "raghaw city near banthara market_lucknow": null,
+  ". near atal chauraha_lucknow": null,
+  "adarsh vihar colony_lucknow": null,
+  "tiwaripur_lucknow": null,
+  "atal chouraha jankipuram_lucknow": null,
+  "khajuha_lucknow": null,
+  "mutkkipur_lucknow": null,
+  "sarjapura attibele road_lucknow": null,
+  "nijampur majhigaon_lucknow": null,
+  "dev contractor_lucknow": null,
+  "comercial plot_lucknow": null,
+  "bhuddeswar_lucknow": null,
+  "madhuban vihar colony_lucknow": null,
+  "saumya city phase-1 expert home infrastructure_lucknow": null,
+  "raybhan khera new jail road mohanlalganj_lucknow": null,
+  "mashak ganj_lucknow": null,
+  "shekhpur_lucknow": null,
+  "prem nagar_lucknow": null,
+  "thikariya ajmer road_jaipur": null,
+  "deo kishanpura_jaipur": null,
+  "ahsiana utsav for senior living kalwar road_jaipur": null,
+  "ganesh vihar-b_jaipur": {
+    "lat": 26.8991909,
+    "lng": 75.7504086
+  },
+  "near manipal university_jaipur": null,
+  "dwarikapuri_jaipur": null,
+  "moji nagar_jaipur": null,
+  "shivraj niketan colony_jaipur": null,
+  "rabindra nagar a_jaipur": null,
+  "bombay hospital jagatapura_jaipur": null,
+  "sitarampuri colony_jaipur": null,
+  "heritage buildcom_jaipur": null,
+  "near dayarampura_jaipur": null,
+  "luniyawas_jaipur": null,
+  "prime location_jaipur": null,
+  "kaladera_jaipur": {
+    "lat": 27.1877692,
+    "lng": 75.6231773
+  },
+  "bhuwaneshwari vatika extension_jaipur": null,
+  "industrial area_jaipur": {
+    "lat": 26.9921975,
+    "lng": 75.7840554
+  },
+  "lalchandpura_jaipur": {
+    "lat": 26.9713579,
+    "lng": 75.6827587
+  },
+  "r-tech capital galleria vaishali nagar_jaipur": null,
+  "bhagat vatika_jaipur": null,
+  "xavier arcade 2 jagatpura_jaipur": null,
+  "ricco industrial area toonga_jaipur": null,
+  "angira nagar_jaipur": null,
+  "rfc colony_jaipur": {
+    "lat": 26.9185507,
+    "lng": 75.7374885
+  },
+  "jda ram nagariya extension_jaipur": null,
+  "agrasen nagar_jaipur": {
+    "lat": 26.9662913,
+    "lng": 75.7840818
+  },
+  "lalpura colony_jaipur": null,
+  "mahana mandi_jaipur": null,
+  "veer vihar_jaipur": {
+    "lat": 26.9185811,
+    "lng": 75.7518234
+  },
+  "braj puri_jaipur": null,
+  "vrindavan colony_jaipur": null,
+  "khetan hospital ke pass vijay bari path no 3sikar road_jaipur": null,
+  "shaurya nagar_jaipur": null,
+  "kanakpura railway bridge_jaipur": null,
+  "old tonk road chaksu_jaipur": null,
+  "meera marg bani park_jaipur": {
+    "lat": 26.9294335,
+    "lng": 75.8029083
+  },
+  "jhalana doongri_jaipur": null,
+  "sanjeevani vihar chaksu_jaipur": null,
+  "panwaliya_jaipur": {
+    "lat": 26.7348217,
+    "lng": 75.1478791
+  },
+  "shankar vihar extension_jaipur": null,
+  "puranibasti_jaipur": null,
+  "mangal vihar arjun nagar_jaipur": null,
+  "padam vihar_jaipur": null,
+  "gopalpura mode_jaipur": null,
+  "block y narayan jaisinghpura_jaipur": null,
+  "shrinath kanha residency_jaipur": null,
+  "redwood nebula_jaipur": null,
+  "shilp colony_jaipur": {
+    "lat": 26.9438409,
+    "lng": 75.7540344
+  },
+  "prithvi raj nagar_jaipur": null,
+  "arjun puri_jaipur": null,
+  "ug 18 galaxy encklev_surat": null,
+  "panna house_surat": null,
+  "amlori sayan road_surat": null,
+  "jehangirabad_surat": null,
+  "ugat canel road jahangirabad_surat": null,
+  "singanpore_surat": {
+    "lat": 21.2237906,
+    "lng": 72.8265763
+  },
+  "mota miya mangrol_surat": {
+    "lat": 21.4615072,
+    "lng": 73.1537192
+  },
+  "om arcade_surat": null,
+  "hariomnagar society_surat": null,
+  "dwarkesh ind society navjivan circle udhna magdalla road_surat": null,
+  "vaishnodevi sky_surat": null,
+  "manibhadra residency_surat": null,
+  "vadod bhestan_surat": {
+    "lat": 21.1277455,
+    "lng": 72.834797
+  },
+  "real kedar bhavan_surat": null,
+  "vareli_surat": null,
+  "kerington rivendel_surat": null,
+  "sarjan society nr parle point_surat": null,
+  "111 acre twp_nagpur": null,
+  "chikna_nagpur": {
+    "lat": 20.9016454,
+    "lng": 79.4564938
+  },
+  "chandrapur_nagpur": {
+    "lat": 20.0000224,
+    "lng": 79.2480963
+  },
+  "sonoli_nagpur": {
+    "lat": 21.3580056,
+    "lng": 78.866719
+  },
+  "mouza wadoda_nagpur": null,
+  "gurudeo nagar_nagpur": null,
+  "tehsil umred_nagpur": {
+    "lat": 20.8463144,
+    "lng": 79.3261334
+  },
+  "butibori umred road_nagpur": null,
+  "nara manglmurti nagar_nagpur": null,
+  "anmol nagar kharbi_nagpur": null,
+  "land at kalmeshwar_nagpur": null,
+  "gurunankpura near kamal talkies behind sanjay bar_nagpur": null,
+  "devika sakshi_nagpur": null,
+  "dattatray apartment_nagpur": null,
+  "vastu vihar parvati park_nagpur": null,
+  "chankuapuram_nagpur": null,
+  "gulmohar apt_nagpur": null,
+  "nagpur (highway treasure)-karli_nagpur": null,
+  "locality_nagpur": null,
+  "dighri_nagpur": null,
+  "manegaon saoner_nagpur": null,
+  "vijay nagar nanda nagar near patnipura_indore": null,
+  "subh labh heights robbot square_indore": null,
+  "sindhu nagar_indore": {
+    "lat": 22.690838,
+    "lng": 75.8383726
+  },
+  "mr-9_indore": {
+    "lat": 22.7428504,
+    "lng": 75.8906425
+  },
+  "shiva residency phase i_indore": null,
+  "phoenix township_indore": null,
+  "neha apartments lalbagh road_indore": null,
+  "kothari market_indore": null,
+  "tilakpath_indore": null,
+  "saver behind charpai hotel_indore": null,
+  "mog line_indore": {
+    "lat": 22.7089551,
+    "lng": 75.8417261
+  },
+  "rau - pithampur road_indore": null,
+  "seva sardar colony near geeta bhawan_indore": null,
+  "barwah_indore": null,
+  "sandipani society_indore": null,
+  "hukumchand mill area_indore": null,
+  "rani bagh_indore": {
+    "lat": 22.6595026,
+    "lng": 75.8906265
+  },
+  "devas road_indore": null,
+  "housing board colony pithampur_indore": null,
+  "shilnath camp_indore": null,
+  "hawa bangala_indore": null,
+  "c sector_indore": {
+    "lat": 22.7491928,
+    "lng": 75.9008932
+  },
+  "pushpratan park colony devguradiya_indore": null,
+  "sanyogita ganj_indore": null,
+  "dwarakapuri main road_indore": null,
+  "tressure hills_indore": null,
+  "tarana_indore": {
+    "lat": 22.926336,
+    "lng": 75.8533884
+  },
+  "eicher chouraha pithampur_indore": null,
+  "b. a_indore": {
+    "lat": 22.6820527,
+    "lng": 75.8810637
+  },
+  "kulathur_coimbatore": {
+    "lat": 11.0488499,
+    "lng": 77.0819185
+  },
+  "thootipalayam pirivu_coimbatore": null,
+  "lakshmi nagar neelambur_coimbatore": null,
+  "marudamalai_coimbatore": {
+    "lat": 11.0434989,
+    "lng": 76.863919
+  },
+  "shiva gardens (opp to shanthi gears)_coimbatore": null,
+  "pappanaickenpudur_coimbatore": null,
+  "keeranatham it-park_coimbatore": null,
+  "kariyampalayam_coimbatore": {
+    "lat": 11.2121583,
+    "lng": 77.0516653
+  },
+  "bharathi nagar ganapathy_coimbatore": null,
+  "makkinampatti_coimbatore": null,
+  "amaya river retreat_coimbatore": null,
+  "sri ram layout_coimbatore": null,
+  "mettuvavi_coimbatore": null,
+  "saravanmpatti_coimbatore": null,
+  "theppakulam street near brookfield_coimbatore": null,
+  "ashwin lilam_coimbatore": null,
+  "kodikuthumala_kochi": null,
+  "a luxury villa near m.g.road_kochi": null,
+  "near jln stadium kaloor_kochi": null,
+  "green meadows residential complex_kochi": null,
+  "it park/ sez for rent in chittethukara_kochi": null,
+  "limda_vadodara": null,
+  "hemdeep towers_vadodara": null,
+  "narayanwadi_vadodara": null,
+  "sokhdakhurd_vadodara": null,
+  "suvarnalaxmi complex_vadodara": {
+    "lat": 22.286355,
+    "lng": 73.2342172
+  },
+  "fatehgunj main road_vadodara": null,
+  "iskon temple road_vadodara": null,
+  "ushakiran society_vadodara": null,
+  "shri siddeshwar krishna_vadodara": null,
+  "first floor nityanand complex sussen tarsali rod_vadodara": null,
+  "param christ_vadodara": null,
+  "indraprastha complex_vadodara": null,
+  "ashray vatika_vadodara": null,
+  "signature infrastructures_vadodara": null,
+  "brushellz industrial park dashrath_vadodara": null,
+  "alkapuri alkapuri_vadodara": {
+    "lat": 22.3108115,
+    "lng": 73.1657755
+  },
+  "channi canal road_vadodara": null,
+  "opposite new high court building_vadodara": null,
+  "newsama road touch_vadodara": null,
+  "dumad chani highway_vadodara": null,
+  "kashiba nagar_vadodara": null,
+  "sai amrut complex_vadodara": null,
+  "madanzapa road_vadodara": null,
+  "rabindranath tagore nagar main road_mysore": null,
+  "horizon_mysore": {
+    "lat": 12.3090644,
+    "lng": 76.6711985
+  },
+  "mahalakshmi vista_mysore": null,
+  "indira nagar_mysore": null,
+  "gss temple hill view_mysore": null,
+  "z p employees welfare association layout_mysore": null,
+  "vijay nagar 4th stage_mysore": null,
+  "bannimantap c layout_mysore": null,
+  "formhouse for sale_mysore": null,
+  "mys-hunsur road highway_mysore": null,
+  "prashanth chaya layout_mysore": null,
+  "periyapatna_mysore": {
+    "lat": 12.3376227,
+    "lng": 76.1029327
+  },
+  "vijayanagar_mysore": {
+    "lat": 12.333285,
+    "lng": 76.6125598
+  },
+  "4 bhk duplex house for rent_mysore": null,
+  "vidyaranyapuram_mysore": {
+    "lat": 12.2792989,
+    "lng": 76.6496047
+  },
+  "j p nagar_mysore": {
+    "lat": 12.2598367,
+    "lng": 76.6401793
+  },
+  "lalitadripura south extension_mysore": null,
+  "anjani nandan dham_bhopal": null,
+  "sarvdharm kolar road_bhopal": null,
+  "the retreat_bhopal": null,
+  "pragati nagar ashoka garden_bhopal": null,
+  "varun nagar_bhopal": {
+    "lat": 23.1619037,
+    "lng": 77.4145512
+  },
+  "maruti nandan complex sahyog vihar bawadia kala e 8 ext_bhopal": null,
+  "visnu residency_bhopal": null,
+  "ashima_bhopal": null,
+  "malipura_bhopal": null,
+  "aakrit aqua city_bhopal": null,
+  "b.d.a bhopal misrod sardar vallabhbhai patel misrod phase 2_bhopal": null,
+  "krishna paradise colony behind peoples mall near mittal college_bhopal": null,
+  "rajdhani parishar kokta transport nagar house no 69_bhopal": null,
+  "sapphire park city_bhopal": null,
+  "anandpuram_visakhapatnam": null,
+  "green hills gated community_visakhapatnam": null,
+  "group houses pendurth_visakhapatnam": null,
+  "ikon jewel_visakhapatnam": null,
+  "diamond park road_visakhapatnam": {
+    "lat": 17.7270221,
+    "lng": 83.3030963
+  },
+  "pendurthy_visakhapatnam": null,
+  "baba college road_visakhapatnam": null,
+  "false_visakhapatnam": null,
+  "pandurangapuram_visakhapatnam": {
+    "lat": 17.7159605,
+    "lng": 83.321721
+  },
+  "srinivasam_visakhapatnam": null,
+  "venkatadri gardens pendurti_visakhapatnam": null,
+  "seethamadhara_visakhapatnam": null
 }
