@@ -1,6 +1,6 @@
 {
   "city": "bangalore",
-  "computed_at": "2026-12-01T02:29:19.610235",
+  "computed_at": "2026-12-02T02:55:17.673954",
   "summary": {
     "total_listings": 58026.0,
     "total_localities": 2151.0,
@@ -36086,20 +36086,20 @@
       "lng": 77.6032599
     },
     {
-      "locality": "Jakkur",
-      "buy_price": 25500000.0,
-      "rent_price": 150000.0,
-      "gross_yield_pct": 7.06,
-      "lat": 13.0784743,
-      "lng": 77.6068938
-    },
-    {
       "locality": "Maruthi Sevanagar",
       "buy_price": 8500000.0,
       "rent_price": 50000.0,
       "gross_yield_pct": 7.06,
       "lat": 13.0026039,
       "lng": 77.6347249
+    },
+    {
+      "locality": "Jakkur",
+      "buy_price": 25500000.0,
+      "rent_price": 150000.0,
+      "gross_yield_pct": 7.06,
+      "lat": 13.0784743,
+      "lng": 77.6068938
     },
     {
       "locality": "Phase 2Nd Jp Nagar",
@@ -36134,20 +36134,20 @@
       "lng": 77.5300705
     },
     {
-      "locality": "Nagasandra",
-      "buy_price": 14100000.0,
-      "rent_price": 80000.0,
-      "gross_yield_pct": 6.81,
-      "lat": 13.0479536,
-      "lng": 77.5001422
-    },
-    {
       "locality": "Kogilu",
       "buy_price": 13000000.0,
       "rent_price": 73750.0,
       "gross_yield_pct": 6.81,
       "lat": 13.1067228,
       "lng": 77.6173956
+    },
+    {
+      "locality": "Nagasandra",
+      "buy_price": 14100000.0,
+      "rent_price": 80000.0,
+      "gross_yield_pct": 6.81,
+      "lat": 13.0479536,
+      "lng": 77.5001422
     },
     {
       "locality": "Chickpet",
@@ -36486,6 +36486,14 @@
       "lng": 77.5373851
     },
     {
+      "locality": "Balaji Layout Cooke Town",
+      "buy_price": 30000000.0,
+      "rent_price": 100000.0,
+      "gross_yield_pct": 4.0,
+      "lat": 13.0003766,
+      "lng": 77.6233584
+    },
+    {
       "locality": "Horamavu",
       "buy_price": 13500000.0,
       "rent_price": 45000.0,
@@ -36500,14 +36508,6 @@
       "gross_yield_pct": 4.0,
       "lat": 13.0429636,
       "lng": 77.5614756
-    },
-    {
-      "locality": "Balaji Layout Cooke Town",
-      "buy_price": 30000000.0,
-      "rent_price": 100000.0,
-      "gross_yield_pct": 4.0,
-      "lat": 13.0003766,
-      "lng": 77.6233584
     },
     {
       "locality": "Outer Ring Road",
@@ -36750,20 +36750,20 @@
       "lng": 77.626837
     },
     {
-      "locality": "Malleshwaram",
-      "buy_price": 20000000.0,
-      "rent_price": 54000.0,
-      "gross_yield_pct": 3.24,
-      "lat": 13.0027353,
-      "lng": 77.5703253
-    },
-    {
       "locality": "Belathur",
       "buy_price": 12400000.0,
       "rent_price": 33500.0,
       "gross_yield_pct": 3.24,
       "lat": 12.9989822,
       "lng": 77.7408733
+    },
+    {
+      "locality": "Malleshwaram",
+      "buy_price": 20000000.0,
+      "rent_price": 54000.0,
+      "gross_yield_pct": 3.24,
+      "lat": 13.0027353,
+      "lng": 77.5703253
     },
     {
       "locality": "Block 4Th Hbr Layout",
@@ -36870,20 +36870,20 @@
       "lng": 77.7211395
     },
     {
-      "locality": "Panathur",
-      "buy_price": 18900000.0,
-      "rent_price": 46000.0,
-      "gross_yield_pct": 2.92,
-      "lat": 12.9351457,
-      "lng": 77.7047541
-    },
-    {
       "locality": "Anekal",
       "buy_price": 18500000.0,
       "rent_price": 45000.0,
       "gross_yield_pct": 2.92,
       "lat": 12.7784026,
       "lng": 77.7393213
+    },
+    {
+      "locality": "Panathur",
+      "buy_price": 18900000.0,
+      "rent_price": 46000.0,
+      "gross_yield_pct": 2.92,
+      "lat": 12.9351457,
+      "lng": 77.7047541
     },
     {
       "locality": "Hoodi",
@@ -36982,20 +36982,20 @@
       "lng": 77.5824229
     },
     {
-      "locality": "Beml Layout Rr Nagar",
-      "buy_price": 33600000.0,
-      "rent_price": 75000.0,
-      "gross_yield_pct": 2.68,
-      "lat": 12.9196528,
-      "lng": 77.5202202
-    },
-    {
       "locality": "Varanasi",
       "buy_price": 15000000.0,
       "rent_price": 33500.0,
       "gross_yield_pct": 2.68,
       "lat": 13.0304962,
       "lng": 77.6860657
+    },
+    {
+      "locality": "Beml Layout Rr Nagar",
+      "buy_price": 33600000.0,
+      "rent_price": 75000.0,
+      "gross_yield_pct": 2.68,
+      "lat": 12.9196528,
+      "lng": 77.5202202
     },
     {
       "locality": "Kannuru",
@@ -37102,20 +37102,20 @@
       "lng": 77.6015856
     },
     {
-      "locality": "Cox Town",
-      "buy_price": 35000000.0,
-      "rent_price": 72500.0,
-      "gross_yield_pct": 2.49,
-      "lat": 12.9934858,
-      "lng": 77.6251081
-    },
-    {
       "locality": "Yeswanthpur",
       "buy_price": 28900000.0,
       "rent_price": 60000.0,
       "gross_yield_pct": 2.49,
       "lat": 13.0221838,
       "lng": 77.5530824
+    },
+    {
+      "locality": "Cox Town",
+      "buy_price": 35000000.0,
+      "rent_price": 72500.0,
+      "gross_yield_pct": 2.49,
+      "lat": 12.9934858,
+      "lng": 77.6251081
     },
     {
       "locality": "Koppa",
@@ -37158,17 +37158,17 @@
       "lng": null
     },
     {
-      "locality": "Murgesh Pallya",
-      "buy_price": 15000000.0,
-      "rent_price": 30000.0,
+      "locality": "Vittal Nagar Kumaraswamy Layout",
+      "buy_price": 17500000.0,
+      "rent_price": 35000.0,
       "gross_yield_pct": 2.4,
       "lat": null,
       "lng": null
     },
     {
-      "locality": "Vittal Nagar Kumaraswamy Layout",
-      "buy_price": 17500000.0,
-      "rent_price": 35000.0,
+      "locality": "Murgesh Pallya",
+      "buy_price": 15000000.0,
+      "rent_price": 30000.0,
       "gross_yield_pct": 2.4,
       "lat": null,
       "lng": null
@@ -37206,20 +37206,20 @@
       "lng": 77.6095615
     },
     {
-      "locality": "Kodathi",
-      "buy_price": 13400000.0,
-      "rent_price": 26000.0,
-      "gross_yield_pct": 2.33,
-      "lat": 12.8905129,
-      "lng": 77.7133427
-    },
-    {
       "locality": "Nagdevanahalli",
       "buy_price": 36000000.0,
       "rent_price": 70000.0,
       "gross_yield_pct": 2.33,
       "lat": null,
       "lng": null
+    },
+    {
+      "locality": "Kodathi",
+      "buy_price": 13400000.0,
+      "rent_price": 26000.0,
+      "gross_yield_pct": 2.33,
+      "lat": 12.8905129,
+      "lng": 77.7133427
     },
     {
       "locality": "Kasavanahalli",
@@ -37230,14 +37230,6 @@
       "lng": 77.6745075
     },
     {
-      "locality": "Bagalakunte",
-      "buy_price": 13000000.0,
-      "rent_price": 24500.0,
-      "gross_yield_pct": 2.26,
-      "lat": null,
-      "lng": null
-    },
-    {
       "locality": "Cunningham Road",
       "buy_price": 106199999.99999999,
       "rent_price": 200000.0,
@@ -37246,12 +37238,12 @@
       "lng": 77.5960537
     },
     {
-      "locality": "4Th T Block East Jayanagar",
-      "buy_price": 45500000.0,
-      "rent_price": 85000.0,
-      "gross_yield_pct": 2.24,
-      "lat": 12.9302534,
-      "lng": 77.5903874
+      "locality": "Bagalakunte",
+      "buy_price": 13000000.0,
+      "rent_price": 24500.0,
+      "gross_yield_pct": 2.26,
+      "lat": null,
+      "lng": null
     },
     {
       "locality": "Rmv Extension Stage 2Nd Rmv",
@@ -37260,6 +37252,14 @@
       "gross_yield_pct": 2.24,
       "lat": 13.0356488,
       "lng": 77.574775
+    },
+    {
+      "locality": "4Th T Block East Jayanagar",
+      "buy_price": 45500000.0,
+      "rent_price": 85000.0,
+      "gross_yield_pct": 2.24,
+      "lat": 12.9302534,
+      "lng": 77.5903874
     },
     {
       "locality": "Off Hosur Road",
@@ -37398,20 +37398,20 @@
       "lng": null
     },
     {
-      "locality": "Kadubeesanahalli",
-      "buy_price": 28500000.0,
-      "rent_price": 47000.0,
-      "gross_yield_pct": 1.98,
-      "lat": 12.938965,
-      "lng": 77.6964066
-    },
-    {
       "locality": "Rr Nagar",
       "buy_price": 19400000.0,
       "rent_price": 32000.0,
       "gross_yield_pct": 1.98,
       "lat": 12.9314733,
       "lng": 77.5290964
+    },
+    {
+      "locality": "Kadubeesanahalli",
+      "buy_price": 28500000.0,
+      "rent_price": 47000.0,
+      "gross_yield_pct": 1.98,
+      "lat": 12.938965,
+      "lng": 77.6964066
     },
     {
       "locality": "Medahalli",
@@ -37598,20 +37598,20 @@
       "lng": 77.4730361
     },
     {
-      "locality": "Phase 2Nd Judicial Layout",
-      "buy_price": 13300000.0,
-      "rent_price": 19000.0,
-      "gross_yield_pct": 1.71,
-      "lat": null,
-      "lng": null
-    },
-    {
       "locality": "Binnamangala Stage 1 Indiranagar",
       "buy_price": 35000000.0,
       "rent_price": 50000.0,
       "gross_yield_pct": 1.71,
       "lat": 12.9839881,
       "lng": 77.6416769
+    },
+    {
+      "locality": "Phase 2Nd Judicial Layout",
+      "buy_price": 13300000.0,
+      "rent_price": 19000.0,
+      "gross_yield_pct": 1.71,
+      "lat": null,
+      "lng": null
     },
     {
       "locality": "Rajarajeshwari Nagar",
@@ -37678,20 +37678,20 @@
       "lng": 77.556621
     },
     {
-      "locality": "Kaval Bairasandra",
-      "buy_price": 15600000.0,
-      "rent_price": 21250.0,
-      "gross_yield_pct": 1.63,
-      "lat": null,
-      "lng": null
-    },
-    {
       "locality": "Defence Colony Indiranagar",
       "buy_price": 125000000.0,
       "rent_price": 170000.0,
       "gross_yield_pct": 1.63,
       "lat": 12.9754968,
       "lng": 77.6413605
+    },
+    {
+      "locality": "Kaval Bairasandra",
+      "buy_price": 15600000.0,
+      "rent_price": 21250.0,
+      "gross_yield_pct": 1.63,
+      "lat": null,
+      "lng": null
     },
     {
       "locality": "Neeladri Nagar",
@@ -37782,12 +37782,12 @@
       "lng": 77.6460411
     },
     {
-      "locality": "Ibbaluru",
-      "buy_price": 50199999.99999999,
-      "rent_price": 60000.0,
+      "locality": "Jakkuru",
+      "buy_price": 65000000.0,
+      "rent_price": 77500.0,
       "gross_yield_pct": 1.43,
-      "lat": 12.9212928,
-      "lng": 77.6630914
+      "lat": 13.0784743,
+      "lng": 77.6068938
     },
     {
       "locality": "Seegehalli Krishnarajapura",
@@ -37798,12 +37798,12 @@
       "lng": null
     },
     {
-      "locality": "Jakkuru",
-      "buy_price": 65000000.0,
-      "rent_price": 77500.0,
+      "locality": "Ibbaluru",
+      "buy_price": 50199999.99999999,
+      "rent_price": 60000.0,
       "gross_yield_pct": 1.43,
-      "lat": 13.0784743,
-      "lng": 77.6068938
+      "lat": 12.9212928,
+      "lng": 77.6630914
     },
     {
       "locality": "Basavanagudi",
@@ -37822,20 +37822,20 @@
       "lng": 77.5577315
     },
     {
-      "locality": "Hegganahalli",
-      "buy_price": 16750000.0,
-      "rent_price": 19500.0,
-      "gross_yield_pct": 1.4,
-      "lat": 13.0034737,
-      "lng": 77.5107376
-    },
-    {
       "locality": "Whitefield Main Road",
       "buy_price": 47000000.0,
       "rent_price": 55000.0,
       "gross_yield_pct": 1.4,
       "lat": 12.9833928,
       "lng": 77.7522711
+    },
+    {
+      "locality": "Hegganahalli",
+      "buy_price": 16750000.0,
+      "rent_price": 19500.0,
+      "gross_yield_pct": 1.4,
+      "lat": 13.0034737,
+      "lng": 77.5107376
     },
     {
       "locality": "Bellandur",
@@ -37942,17 +37942,17 @@
       "lng": 77.6110455
     },
     {
-      "locality": "Harsha Layout Kengeri Satellite Town",
-      "buy_price": 146500000.0,
-      "rent_price": 150000.0,
+      "locality": "Shreyas Colony Jp Nagar",
+      "buy_price": 17500000.0,
+      "rent_price": 18000.0,
       "gross_yield_pct": 1.23,
       "lat": null,
       "lng": null
     },
     {
-      "locality": "Shreyas Colony Jp Nagar",
-      "buy_price": 17500000.0,
-      "rent_price": 18000.0,
+      "locality": "Harsha Layout Kengeri Satellite Town",
+      "buy_price": 146500000.0,
+      "rent_price": 150000.0,
       "gross_yield_pct": 1.23,
       "lat": null,
       "lng": null
@@ -37982,6 +37982,22 @@
       "lng": 77.6766779
     },
     {
+      "locality": "Avalahalli",
+      "buy_price": 35450000.0,
+      "rent_price": 35000.0,
+      "gross_yield_pct": 1.18,
+      "lat": 12.9459464,
+      "lng": 77.5409354
+    },
+    {
+      "locality": "Rk Hegde Nagar",
+      "buy_price": 25500000.0,
+      "rent_price": 25000.0,
+      "gross_yield_pct": 1.18,
+      "lat": 13.063945,
+      "lng": 77.6335951
+    },
+    {
       "locality": "Block 2Nd Hrbr Layout",
       "buy_price": 141900000.0,
       "rent_price": 140000.0,
@@ -37996,22 +38012,6 @@
       "gross_yield_pct": 1.18,
       "lat": 12.9377243,
       "lng": 77.7280705
-    },
-    {
-      "locality": "Rk Hegde Nagar",
-      "buy_price": 25500000.0,
-      "rent_price": 25000.0,
-      "gross_yield_pct": 1.18,
-      "lat": 13.063945,
-      "lng": 77.6335951
-    },
-    {
-      "locality": "Avalahalli",
-      "buy_price": 35450000.0,
-      "rent_price": 35000.0,
-      "gross_yield_pct": 1.18,
-      "lat": 12.9459464,
-      "lng": 77.5409354
     },
     {
       "locality": "Block 1St Hrbr Layout",
@@ -38030,20 +38030,20 @@
       "lng": 77.7126676
     },
     {
-      "locality": "Block 8 Jaya Nagar",
-      "buy_price": 65000000.0,
-      "rent_price": 60000.0,
-      "gross_yield_pct": 1.11,
-      "lat": 12.9391221,
-      "lng": 77.5638395
-    },
-    {
       "locality": "Brookefield",
       "buy_price": 97400000.0,
       "rent_price": 90000.0,
       "gross_yield_pct": 1.11,
       "lat": 12.9652094,
       "lng": 77.717936
+    },
+    {
+      "locality": "Block 8 Jaya Nagar",
+      "buy_price": 65000000.0,
+      "rent_price": 60000.0,
+      "gross_yield_pct": 1.11,
+      "lat": 12.9391221,
+      "lng": 77.5638395
     },
     {
       "locality": "Stage 1 Indiranagar",
@@ -38278,20 +38278,20 @@
       "lng": 77.6777817
     },
     {
-      "locality": "Hmt Layout Nagasandra",
-      "buy_price": 26600000.0,
-      "rent_price": 16000.0,
-      "gross_yield_pct": 0.72,
-      "lat": 13.03553,
-      "lng": 77.5027084
-    },
-    {
       "locality": "Kannamangala",
       "buy_price": 28300000.0,
       "rent_price": 17000.0,
       "gross_yield_pct": 0.72,
       "lat": 13.015491,
       "lng": 77.7631731
+    },
+    {
+      "locality": "Hmt Layout Nagasandra",
+      "buy_price": 26600000.0,
+      "rent_price": 16000.0,
+      "gross_yield_pct": 0.72,
+      "lat": 13.03553,
+      "lng": 77.5027084
     },
     {
       "locality": "Stage 1St Domlur",
@@ -38326,20 +38326,20 @@
       "lng": 77.653129
     },
     {
-      "locality": "Kartik Nagar",
-      "buy_price": 41500000.0,
-      "rent_price": 22000.0,
-      "gross_yield_pct": 0.64,
-      "lat": 12.9783896,
-      "lng": 77.637303
-    },
-    {
       "locality": "Stage 1 Btm Layout",
       "buy_price": 47000000.0,
       "rent_price": 24999.0,
       "gross_yield_pct": 0.64,
       "lat": 12.9140008,
       "lng": 77.6102821
+    },
+    {
+      "locality": "Kartik Nagar",
+      "buy_price": 41500000.0,
+      "rent_price": 22000.0,
+      "gross_yield_pct": 0.64,
+      "lat": 12.9783896,
+      "lng": 77.637303
     },
     {
       "locality": "Amruthahalli Main Road",

@@ -1,6 +1,6 @@
 {
   "city": "bhopal",
-  "computed_at": "2026-12-01T02:29:19.885538",
+  "computed_at": "2026-12-02T02:55:17.896970",
   "summary": {
     "total_listings": 17229.0,
     "total_localities": 683.0,
@@ -12879,20 +12879,20 @@
       "lng": 77.3926005
     },
     {
-      "locality": "M P Nagar",
-      "buy_price": 6000000.0,
-      "rent_price": 56000.0,
-      "gross_yield_pct": 11.2,
-      "lat": 23.2335177,
-      "lng": 77.4325731
-    },
-    {
       "locality": "Raisen Road",
       "buy_price": 3000000.0,
       "rent_price": 28000.0,
       "gross_yield_pct": 11.2,
       "lat": 23.249244,
       "lng": 77.4952683
+    },
+    {
+      "locality": "M P Nagar",
+      "buy_price": 6000000.0,
+      "rent_price": 56000.0,
+      "gross_yield_pct": 11.2,
+      "lat": 23.2335177,
+      "lng": 77.4325731
     },
     {
       "locality": "Jahangirabad",
@@ -13175,14 +13175,6 @@
       "lng": null
     },
     {
-      "locality": "Mubarakpur",
-      "buy_price": 4000000.0,
-      "rent_price": 17500.0,
-      "gross_yield_pct": 5.25,
-      "lat": 23.3086694,
-      "lng": 77.3156698
-    },
-    {
       "locality": "Jawahar Chowk",
       "buy_price": 8000000.0,
       "rent_price": 35000.0,
@@ -13191,12 +13183,12 @@
       "lng": null
     },
     {
-      "locality": "Neelbad",
-      "buy_price": 3500000.0,
-      "rent_price": 15000.0,
-      "gross_yield_pct": 5.14,
-      "lat": 23.1922407,
-      "lng": 77.3424173
+      "locality": "Mubarakpur",
+      "buy_price": 4000000.0,
+      "rent_price": 17500.0,
+      "gross_yield_pct": 5.25,
+      "lat": 23.3086694,
+      "lng": 77.3156698
     },
     {
       "locality": "Bda Colony",
@@ -13207,12 +13199,28 @@
       "lng": 77.3789461
     },
     {
+      "locality": "Neelbad",
+      "buy_price": 3500000.0,
+      "rent_price": 15000.0,
+      "gross_yield_pct": 5.14,
+      "lat": 23.1922407,
+      "lng": 77.3424173
+    },
+    {
       "locality": "New Subhash Nagar",
       "buy_price": 2500000.0,
       "rent_price": 10500.0,
       "gross_yield_pct": 5.04,
       "lat": 23.2345984,
       "lng": 77.4011924
+    },
+    {
+      "locality": "Airport Road",
+      "buy_price": 3600000.0,
+      "rent_price": 15000.0,
+      "gross_yield_pct": 5.0,
+      "lat": 23.2871703,
+      "lng": 77.3540717
     },
     {
       "locality": "Katara Hills",
@@ -13231,20 +13239,20 @@
       "lng": 77.4393691
     },
     {
-      "locality": "Airport Road",
-      "buy_price": 3600000.0,
-      "rent_price": 15000.0,
-      "gross_yield_pct": 5.0,
-      "lat": 23.2871703,
-      "lng": 77.3540717
-    },
-    {
       "locality": "Kohefiza",
       "buy_price": 5350000.0,
       "rent_price": 22000.0,
       "gross_yield_pct": 4.93,
       "lat": 23.2634286,
       "lng": 77.372502
+    },
+    {
+      "locality": "Kolar Road Janki Nagar",
+      "buy_price": 3000000.0,
+      "rent_price": 12000.0,
+      "gross_yield_pct": 4.8,
+      "lat": 23.2034627,
+      "lng": 77.4167629
     },
     {
       "locality": "Jatkhedi",
@@ -13261,14 +13269,6 @@
       "gross_yield_pct": 4.8,
       "lat": 23.1554326,
       "lng": 77.4171866
-    },
-    {
-      "locality": "Kolar Road Janki Nagar",
-      "buy_price": 3000000.0,
-      "rent_price": 12000.0,
-      "gross_yield_pct": 4.8,
-      "lat": 23.2034627,
-      "lng": 77.4167629
     },
     {
       "locality": "Bhanpura",
@@ -13471,20 +13471,20 @@
       "lng": 77.4059977
     },
     {
-      "locality": "Jain Nagar",
-      "buy_price": 6000000.0,
-      "rent_price": 15000.0,
-      "gross_yield_pct": 3.0,
-      "lat": 23.2741682,
-      "lng": 77.4708611
-    },
-    {
       "locality": "Raksha Vihar",
       "buy_price": 4000000.0,
       "rent_price": 10000.0,
       "gross_yield_pct": 3.0,
       "lat": null,
       "lng": null
+    },
+    {
+      "locality": "Jain Nagar",
+      "buy_price": 6000000.0,
+      "rent_price": 15000.0,
+      "gross_yield_pct": 3.0,
+      "lat": 23.2741682,
+      "lng": 77.4708611
     },
     {
       "locality": "Jk Road",
@@ -13575,6 +13575,14 @@
       "lng": 77.4762617
     },
     {
+      "locality": "Bhanpur",
+      "buy_price": 4000000.0,
+      "rent_price": 8000.0,
+      "gross_yield_pct": 2.4,
+      "lat": 23.1385783,
+      "lng": 77.3387038
+    },
+    {
       "locality": "Chitra Gupt Nagar",
       "buy_price": 9000000.0,
       "rent_price": 18000.0,
@@ -13589,14 +13597,6 @@
       "gross_yield_pct": 2.4,
       "lat": 23.230229,
       "lng": 77.4866612
-    },
-    {
-      "locality": "Bhanpur",
-      "buy_price": 4000000.0,
-      "rent_price": 8000.0,
-      "gross_yield_pct": 2.4,
-      "lat": 23.1385783,
-      "lng": 77.3387038
     },
     {
       "locality": "Barkhedi",
@@ -13679,20 +13679,20 @@
       "lng": 77.4101825
     },
     {
-      "locality": "Vaishali Nagar",
-      "buy_price": 13500000.0,
-      "rent_price": 20000.0,
-      "gross_yield_pct": 1.78,
-      "lat": 23.2116878,
-      "lng": 77.3964532
-    },
-    {
       "locality": "Ayodhya Nagar Extension",
       "buy_price": 6750000.0,
       "rent_price": 10000.0,
       "gross_yield_pct": 1.78,
       "lat": null,
       "lng": null
+    },
+    {
+      "locality": "Vaishali Nagar",
+      "buy_price": 13500000.0,
+      "rent_price": 20000.0,
+      "gross_yield_pct": 1.78,
+      "lat": 23.2116878,
+      "lng": 77.3964532
     },
     {
       "locality": "Kokta Bypass Road",

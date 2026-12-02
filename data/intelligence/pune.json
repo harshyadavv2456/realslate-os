@@ -1,6 +1,6 @@
 {
   "city": "pune",
-  "computed_at": "2026-12-01T02:29:24.126171",
+  "computed_at": "2026-12-02T02:55:21.737400",
   "summary": {
     "total_listings": 41178.0,
     "total_localities": 616.0,
@@ -13163,14 +13163,6 @@
       "lng": 73.8865816
     },
     {
-      "locality": "Kharadi",
-      "buy_price": 15000000.0,
-      "rent_price": 75000.0,
-      "gross_yield_pct": 6.0,
-      "lat": 18.5512763,
-      "lng": 73.9416575
-    },
-    {
       "locality": "Baner Highway Side Rd",
       "buy_price": 10000000.0,
       "rent_price": 50000.0,
@@ -13179,12 +13171,12 @@
       "lng": null
     },
     {
-      "locality": "Hinjawadi",
-      "buy_price": 9000000.0,
-      "rent_price": 44000.0,
-      "gross_yield_pct": 5.87,
-      "lat": 18.5927532,
-      "lng": 73.7382151
+      "locality": "Kharadi",
+      "buy_price": 15000000.0,
+      "rent_price": 75000.0,
+      "gross_yield_pct": 6.0,
+      "lat": 18.5512763,
+      "lng": 73.9416575
     },
     {
       "locality": "Gultekdi",
@@ -13193,6 +13185,14 @@
       "gross_yield_pct": 5.87,
       "lat": 18.4938936,
       "lng": 73.8676329
+    },
+    {
+      "locality": "Hinjawadi",
+      "buy_price": 9000000.0,
+      "rent_price": 44000.0,
+      "gross_yield_pct": 5.87,
+      "lat": 18.5927532,
+      "lng": 73.7382151
     },
     {
       "locality": "Senapati Bapat Road",
@@ -13299,20 +13299,20 @@
       "lng": 73.7878295
     },
     {
-      "locality": "Manjari Bk",
-      "buy_price": 4190000.0,
-      "rent_price": 16000.0,
-      "gross_yield_pct": 4.58,
-      "lat": 18.5041908,
-      "lng": 73.9621959
-    },
-    {
       "locality": "Shankar Kalat Nagar",
       "buy_price": 11800000.0,
       "rent_price": 45000.0,
       "gross_yield_pct": 4.58,
       "lat": 18.6040926,
       "lng": 73.7540653
+    },
+    {
+      "locality": "Manjari Bk",
+      "buy_price": 4190000.0,
+      "rent_price": 16000.0,
+      "gross_yield_pct": 4.58,
+      "lat": 18.5041908,
+      "lng": 73.9621959
     },
     {
       "locality": "Camp",
@@ -13395,20 +13395,20 @@
       "lng": null
     },
     {
-      "locality": "Baner Road",
-      "buy_price": 22850000.0,
-      "rent_price": 77500.0,
-      "gross_yield_pct": 4.07,
-      "lat": 18.5594871,
-      "lng": 73.7899007
-    },
-    {
       "locality": "Pimpri Chinchwad",
       "buy_price": 11500000.0,
       "rent_price": 39000.0,
       "gross_yield_pct": 4.07,
       "lat": 18.6279288,
       "lng": 73.8009829
+    },
+    {
+      "locality": "Baner Road",
+      "buy_price": 22850000.0,
+      "rent_price": 77500.0,
+      "gross_yield_pct": 4.07,
+      "lat": 18.5594871,
+      "lng": 73.7899007
     },
     {
       "locality": "Dehu Road",
@@ -13499,20 +13499,20 @@
       "lng": null
     },
     {
-      "locality": "Bhunde Vasti",
-      "buy_price": 9500000.0,
-      "rent_price": 26000.0,
-      "gross_yield_pct": 3.28,
-      "lat": null,
-      "lng": null
-    },
-    {
       "locality": "Sinhgad Road",
       "buy_price": 9500000.0,
       "rent_price": 26000.0,
       "gross_yield_pct": 3.28,
       "lat": 18.4538138,
       "lng": 73.8388505
+    },
+    {
+      "locality": "Bhunde Vasti",
+      "buy_price": 9500000.0,
+      "rent_price": 26000.0,
+      "gross_yield_pct": 3.28,
+      "lat": null,
+      "lng": null
     },
     {
       "locality": "Lokmanya Bal Gangadhar Tilak Road",
@@ -13635,20 +13635,20 @@
       "lng": 73.8913309
     },
     {
-      "locality": "Mohammed Wadi",
-      "buy_price": 13400000.0,
-      "rent_price": 28000.0,
-      "gross_yield_pct": 2.51,
-      "lat": null,
-      "lng": null
-    },
-    {
       "locality": "Mumbai Pune Expressway",
       "buy_price": 16000000.0,
       "rent_price": 33500.0,
       "gross_yield_pct": 2.51,
       "lat": 18.6631642,
       "lng": 73.7207441
+    },
+    {
+      "locality": "Mohammed Wadi",
+      "buy_price": 13400000.0,
+      "rent_price": 28000.0,
+      "gross_yield_pct": 2.51,
+      "lat": null,
+      "lng": null
     },
     {
       "locality": "Karvenagar",
@@ -13667,20 +13667,20 @@
       "lng": 73.9461373
     },
     {
-      "locality": "Nagar Road",
-      "buy_price": 49500000.0,
-      "rent_price": 99000.0,
-      "gross_yield_pct": 2.4,
-      "lat": 18.5807776,
-      "lng": 73.9805339
-    },
-    {
       "locality": "Karve Road",
       "buy_price": 21000000.0,
       "rent_price": 42000.0,
       "gross_yield_pct": 2.4,
       "lat": 18.4998369,
       "lng": 73.8136669
+    },
+    {
+      "locality": "Nagar Road",
+      "buy_price": 49500000.0,
+      "rent_price": 99000.0,
+      "gross_yield_pct": 2.4,
+      "lat": 18.5807776,
+      "lng": 73.9805339
     },
     {
       "locality": "Ram Nagar Bavdhan",
@@ -13795,17 +13795,17 @@
       "lng": null
     },
     {
-      "locality": "Sangamvadi",
-      "buy_price": 147200000.0,
-      "rent_price": 120000.0,
+      "locality": "Manjri Budruk",
+      "buy_price": 11000000.0,
+      "rent_price": 9000.0,
       "gross_yield_pct": 0.98,
       "lat": null,
       "lng": null
     },
     {
-      "locality": "Manjri Budruk",
-      "buy_price": 11000000.0,
-      "rent_price": 9000.0,
+      "locality": "Sangamvadi",
+      "buy_price": 147200000.0,
+      "rent_price": 120000.0,
       "gross_yield_pct": 0.98,
       "lat": null,
       "lng": null
