@@ -1,6 +1,6 @@
 {
   "city": "delhi ncr",
-  "computed_at": "2026-12-02T02:55:18.748094",
+  "computed_at": "2026-12-08T02:14:50.698300",
   "summary": {
     "total_listings": 33346.0,
     "total_localities": 941.0,
@@ -19191,20 +19191,20 @@
       "lng": null
     },
     {
-      "locality": "Kirti Nagar New",
-      "buy_price": 32500000.0,
-      "rent_price": 200000.0,
-      "gross_yield_pct": 7.38,
-      "lat": 28.6475771,
-      "lng": 77.1456436
-    },
-    {
       "locality": "Connaught Place New",
       "buy_price": 65000000.0,
       "rent_price": 400000.0,
       "gross_yield_pct": 7.38,
       "lat": 28.6223066,
       "lng": 77.2394313
+    },
+    {
+      "locality": "Kirti Nagar New",
+      "buy_price": 32500000.0,
+      "rent_price": 200000.0,
+      "gross_yield_pct": 7.38,
+      "lat": 28.6475771,
+      "lng": 77.1456436
     },
     {
       "locality": "Sector 5 Rohini New",
@@ -19367,20 +19367,20 @@
       "lng": 77.1069248
     },
     {
-      "locality": "Shahdara New",
-      "buy_price": 6250000.0,
-      "rent_price": 25000.0,
-      "gross_yield_pct": 4.8,
-      "lat": 28.6816931,
-      "lng": 77.3281381
-    },
-    {
       "locality": "Phase 2 Model Town New",
       "buy_price": 37500000.0,
       "rent_price": 150000.0,
       "gross_yield_pct": 4.8,
       "lat": null,
       "lng": null
+    },
+    {
+      "locality": "Shahdara New",
+      "buy_price": 6250000.0,
+      "rent_price": 25000.0,
+      "gross_yield_pct": 4.8,
+      "lat": 28.6816931,
+      "lng": 77.3281381
     },
     {
       "locality": "Sector 7 Rohini New",
@@ -19575,22 +19575,6 @@
       "lng": null
     },
     {
-      "locality": "Nirman Vihar Preet Vihar New",
-      "buy_price": 30000000.0,
-      "rent_price": 80000.0,
-      "gross_yield_pct": 3.2,
-      "lat": null,
-      "lng": null
-    },
-    {
-      "locality": "Punjabi Bagh New",
-      "buy_price": 45000000.0,
-      "rent_price": 120000.0,
-      "gross_yield_pct": 3.2,
-      "lat": 28.669427,
-      "lng": 77.1280011
-    },
-    {
       "locality": "West End Colony New",
       "buy_price": 299700000.0,
       "rent_price": 800000.0,
@@ -19605,6 +19589,22 @@
       "gross_yield_pct": 3.2,
       "lat": 28.6433841,
       "lng": 77.1777613
+    },
+    {
+      "locality": "Punjabi Bagh New",
+      "buy_price": 45000000.0,
+      "rent_price": 120000.0,
+      "gross_yield_pct": 3.2,
+      "lat": 28.669427,
+      "lng": 77.1280011
+    },
+    {
+      "locality": "Nirman Vihar Preet Vihar New",
+      "buy_price": 30000000.0,
+      "rent_price": 80000.0,
+      "gross_yield_pct": 3.2,
+      "lat": null,
+      "lng": null
     },
     {
       "locality": "Vasant Vihar New",
@@ -19671,20 +19671,20 @@
       "lng": 77.1918553
     },
     {
-      "locality": "Sector 6 Dwarka New",
-      "buy_price": 28000000.0,
-      "rent_price": 65000.0,
-      "gross_yield_pct": 2.79,
-      "lat": 28.5592726,
-      "lng": 77.0666248
-    },
-    {
       "locality": "Najafgarh New",
       "buy_price": 4200000.0,
       "rent_price": 9750.0,
       "gross_yield_pct": 2.79,
       "lat": null,
       "lng": null
+    },
+    {
+      "locality": "Sector 6 Dwarka New",
+      "buy_price": 28000000.0,
+      "rent_price": 65000.0,
+      "gross_yield_pct": 2.79,
+      "lat": 28.5592726,
+      "lng": 77.0666248
     },
     {
       "locality": "Okhla Phase 2 New",
@@ -19711,20 +19711,20 @@
       "lng": 77.1807649
     },
     {
-      "locality": "Block A3 Janakpuri New",
-      "buy_price": 67500000.0,
-      "rent_price": 150000.0,
-      "gross_yield_pct": 2.67,
-      "lat": null,
-      "lng": null
-    },
-    {
       "locality": "New",
       "buy_price": 27000000.0,
       "rent_price": 60000.0,
       "gross_yield_pct": 2.67,
       "lat": 28.6223066,
       "lng": 77.2394313
+    },
+    {
+      "locality": "Block A3 Janakpuri New",
+      "buy_price": 67500000.0,
+      "rent_price": 150000.0,
+      "gross_yield_pct": 2.67,
+      "lat": null,
+      "lng": null
     },
     {
       "locality": "Burari New",
@@ -19807,20 +19807,20 @@
       "lng": 77.3135343
     },
     {
-      "locality": "Nangloi New",
-      "buy_price": 3200000.0,
-      "rent_price": 6000.0,
-      "gross_yield_pct": 2.25,
-      "lat": null,
-      "lng": null
-    },
-    {
       "locality": "Janakpuri New",
       "buy_price": 40000000.0,
       "rent_price": 75000.0,
       "gross_yield_pct": 2.25,
       "lat": 28.6111367,
       "lng": 77.1098303
+    },
+    {
+      "locality": "Nangloi New",
+      "buy_price": 3200000.0,
+      "rent_price": 6000.0,
+      "gross_yield_pct": 2.25,
+      "lat": null,
+      "lng": null
     },
     {
       "locality": "Palam Colony Palam New",
@@ -19895,20 +19895,20 @@
       "lng": null
     },
     {
-      "locality": "Vijay Nagar New",
-      "buy_price": 30000000.0,
-      "rent_price": 45000.0,
-      "gross_yield_pct": 1.8,
-      "lat": 28.6826115,
-      "lng": 77.2002135
-    },
-    {
       "locality": "South Extension 2 New",
       "buy_price": 120000000.0,
       "rent_price": 180000.0,
       "gross_yield_pct": 1.8,
       "lat": 28.5178923,
       "lng": 77.198161
+    },
+    {
+      "locality": "Vijay Nagar New",
+      "buy_price": 30000000.0,
+      "rent_price": 45000.0,
+      "gross_yield_pct": 1.8,
+      "lat": 28.6826115,
+      "lng": 77.2002135
     },
     {
       "locality": "Safdarjung Enclave New",

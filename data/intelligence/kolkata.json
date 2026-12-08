@@ -1,6 +1,6 @@
 {
   "city": "kolkata",
-  "computed_at": "2026-12-02T02:55:20.214845",
+  "computed_at": "2026-12-08T02:14:52.273491",
   "summary": {
     "total_listings": 29171.0,
     "total_localities": 948.0,
@@ -21833,14 +21833,6 @@
       "lng": null
     },
     {
-      "locality": "Boral",
-      "buy_price": 1700000.0,
-      "rent_price": 8500.0,
-      "gross_yield_pct": 6.0,
-      "lat": 22.569996,
-      "lng": 88.3636723
-    },
-    {
       "locality": "Rash Behari Avenue",
       "buy_price": 10000000.0,
       "rent_price": 50000.0,
@@ -21849,12 +21841,12 @@
       "lng": 88.3714997
     },
     {
-      "locality": "Kalikapur Road",
-      "buy_price": 6000000.0,
-      "rent_price": 30000.0,
+      "locality": "Boral",
+      "buy_price": 1700000.0,
+      "rent_price": 8500.0,
       "gross_yield_pct": 6.0,
-      "lat": 22.5025985,
-      "lng": 88.39183
+      "lat": 22.569996,
+      "lng": 88.3636723
     },
     {
       "locality": "Motilal Gupta Road",
@@ -21863,6 +21855,14 @@
       "gross_yield_pct": 6.0,
       "lat": 22.4871387,
       "lng": 88.3322013
+    },
+    {
+      "locality": "Kalikapur Road",
+      "buy_price": 6000000.0,
+      "rent_price": 30000.0,
+      "gross_yield_pct": 6.0,
+      "lat": 22.5025985,
+      "lng": 88.39183
     },
     {
       "locality": "Sukant Nagar Sector 4 Salt Lake",
@@ -21945,14 +21945,6 @@
       "lng": 88.3501171
     },
     {
-      "locality": "Bally",
-      "buy_price": 2700000.0,
-      "rent_price": 12000.0,
-      "gross_yield_pct": 5.33,
-      "lat": 22.6469581,
-      "lng": 88.343612
-    },
-    {
       "locality": "Purba Barisha",
       "buy_price": 4500000.0,
       "rent_price": 20000.0,
@@ -21967,6 +21959,14 @@
       "gross_yield_pct": 5.33,
       "lat": null,
       "lng": null
+    },
+    {
+      "locality": "Bally",
+      "buy_price": 2700000.0,
+      "rent_price": 12000.0,
+      "gross_yield_pct": 5.33,
+      "lat": 22.6469581,
+      "lng": 88.343612
     },
     {
       "locality": "Hussainpur",
@@ -22081,20 +22081,20 @@
       "lng": 88.4399813
     },
     {
-      "locality": "Action Area 1D",
-      "buy_price": 11800000.0,
-      "rent_price": 46000.0,
-      "gross_yield_pct": 4.68,
-      "lat": 22.6129078,
-      "lng": 88.4665536
-    },
-    {
       "locality": "Dum Dum Cantonment",
       "buy_price": 3850000.0,
       "rent_price": 15000.0,
       "gross_yield_pct": 4.68,
       "lat": 22.6364899,
       "lng": 88.4120228
+    },
+    {
+      "locality": "Action Area 1D",
+      "buy_price": 11800000.0,
+      "rent_price": 46000.0,
+      "gross_yield_pct": 4.68,
+      "lat": 22.6129078,
+      "lng": 88.4665536
     },
     {
       "locality": "New Barrakpur",
@@ -22281,12 +22281,12 @@
       "lng": 88.3650003
     },
     {
-      "locality": "Bediapara South Dumdum",
-      "buy_price": 3600000.0,
-      "rent_price": 12000.0,
+      "locality": "Kamalgazi Sonarpur Road",
+      "buy_price": 7500000.0,
+      "rent_price": 25000.0,
       "gross_yield_pct": 4.0,
-      "lat": null,
-      "lng": null
+      "lat": 22.444246,
+      "lng": 88.4110832
     },
     {
       "locality": "Mukundapur",
@@ -22297,12 +22297,12 @@
       "lng": 88.398449
     },
     {
-      "locality": "Kamalgazi Sonarpur Road",
-      "buy_price": 7500000.0,
-      "rent_price": 25000.0,
+      "locality": "Bediapara South Dumdum",
+      "buy_price": 3600000.0,
+      "rent_price": 12000.0,
       "gross_yield_pct": 4.0,
-      "lat": 22.444246,
-      "lng": 88.4110832
+      "lat": null,
+      "lng": null
     },
     {
       "locality": "Prafulla Kanan",
@@ -22409,6 +22409,14 @@
       "lng": null
     },
     {
+      "locality": "Kaikhali",
+      "buy_price": 4950000.0,
+      "rent_price": 15000.0,
+      "gross_yield_pct": 3.64,
+      "lat": 22.6344209,
+      "lng": 88.4346171
+    },
+    {
       "locality": "Gariahat Road",
       "buy_price": 13200000.0,
       "rent_price": 40000.0,
@@ -22425,20 +22433,12 @@
       "lng": null
     },
     {
-      "locality": "Kaikhali",
-      "buy_price": 4950000.0,
-      "rent_price": 15000.0,
-      "gross_yield_pct": 3.64,
-      "lat": 22.6344209,
-      "lng": 88.4346171
-    },
-    {
-      "locality": "Joka",
-      "buy_price": 5000000.0,
-      "rent_price": 15000.0,
+      "locality": "Ramrajatala",
+      "buy_price": 14000000.0,
+      "rent_price": 42000.0,
       "gross_yield_pct": 3.6,
-      "lat": 22.4440967,
-      "lng": 88.3017146
+      "lat": 22.5886606,
+      "lng": 88.2966655
     },
     {
       "locality": "Dum Dum Park",
@@ -22449,12 +22449,12 @@
       "lng": 88.4230377
     },
     {
-      "locality": "Ramrajatala",
-      "buy_price": 14000000.0,
-      "rent_price": 42000.0,
+      "locality": "Joka",
+      "buy_price": 5000000.0,
+      "rent_price": 15000.0,
       "gross_yield_pct": 3.6,
-      "lat": 22.5886606,
-      "lng": 88.2966655
+      "lat": 22.4440967,
+      "lng": 88.3017146
     },
     {
       "locality": "Jyangra Bottala",
@@ -22721,17 +22721,17 @@
       "lng": 88.3456331
     },
     {
-      "locality": "Airport 2 Number Gate",
-      "buy_price": 5500000.0,
-      "rent_price": 12000.0,
+      "locality": "Tollygunge Karunamoyee",
+      "buy_price": 7800000.0,
+      "rent_price": 17000.0,
       "gross_yield_pct": 2.62,
       "lat": null,
       "lng": null
     },
     {
-      "locality": "Tollygunge Karunamoyee",
-      "buy_price": 7800000.0,
-      "rent_price": 17000.0,
+      "locality": "Airport 2 Number Gate",
+      "buy_price": 5500000.0,
+      "rent_price": 12000.0,
       "gross_yield_pct": 2.62,
       "lat": null,
       "lng": null
@@ -22785,14 +22785,6 @@
       "lng": 88.390122
     },
     {
-      "locality": "Jodhpur Gardens",
-      "buy_price": 13500000.0,
-      "rent_price": 25000.0,
-      "gross_yield_pct": 2.22,
-      "lat": 22.5048704,
-      "lng": 88.3649242
-    },
-    {
       "locality": "Sinthee",
       "buy_price": 8500000.0,
       "rent_price": 15750.0,
@@ -22801,12 +22793,12 @@
       "lng": 88.3778696
     },
     {
-      "locality": "Parnasree Palli",
-      "buy_price": 9310000.0,
-      "rent_price": 17000.0,
-      "gross_yield_pct": 2.19,
-      "lat": null,
-      "lng": null
+      "locality": "Jodhpur Gardens",
+      "buy_price": 13500000.0,
+      "rent_price": 25000.0,
+      "gross_yield_pct": 2.22,
+      "lat": 22.5048704,
+      "lng": 88.3649242
     },
     {
       "locality": "Eastern Metropolitan Bypass",
@@ -22815,6 +22807,14 @@
       "gross_yield_pct": 2.19,
       "lat": 22.5663759,
       "lng": 88.4061825
+    },
+    {
+      "locality": "Parnasree Palli",
+      "buy_price": 9310000.0,
+      "rent_price": 17000.0,
+      "gross_yield_pct": 2.19,
+      "lat": null,
+      "lng": null
     },
     {
       "locality": "New Alipore",
