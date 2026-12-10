@@ -1,6 +1,6 @@
 {
   "city": "noida",
-  "computed_at": "2026-12-08T02:14:53.611141",
+  "computed_at": "2026-12-10T03:17:13.190690",
   "summary": {
     "total_listings": 32055.0,
     "total_localities": 522.0,
@@ -12502,20 +12502,20 @@
       "lng": 77.3761378
     },
     {
-      "locality": "Block C Sector 41",
-      "buy_price": 60000000.0,
-      "rent_price": 75000.0,
-      "gross_yield_pct": 1.5,
-      "lat": 28.6092332,
-      "lng": 77.3471077
-    },
-    {
       "locality": "Block B Sector 49",
       "buy_price": 80000000.0,
       "rent_price": 100000.0,
       "gross_yield_pct": 1.5,
       "lat": 28.6098448,
       "lng": 77.3436408
+    },
+    {
+      "locality": "Block C Sector 41",
+      "buy_price": 60000000.0,
+      "rent_price": 75000.0,
+      "gross_yield_pct": 1.5,
+      "lat": 28.6092332,
+      "lng": 77.3471077
     },
     {
       "locality": "Block A Sector 4",
@@ -12558,20 +12558,20 @@
       "lng": 77.3525353
     },
     {
-      "locality": "A Block Sector 58",
-      "buy_price": 239500000.0,
-      "rent_price": 280000.0,
-      "gross_yield_pct": 1.4,
-      "lat": null,
-      "lng": null
-    },
-    {
       "locality": "Block B Sector 44",
       "buy_price": 77100000.0,
       "rent_price": 90000.0,
       "gross_yield_pct": 1.4,
       "lat": 28.6197533,
       "lng": 77.3703883
+    },
+    {
+      "locality": "A Block Sector 58",
+      "buy_price": 239500000.0,
+      "rent_price": 280000.0,
+      "gross_yield_pct": 1.4,
+      "lat": null,
+      "lng": null
     },
     {
       "locality": "A Block Sector 63",
@@ -12598,20 +12598,20 @@
       "lng": 77.377778
     },
     {
-      "locality": "Sector 121",
-      "buy_price": 34700000.0,
-      "rent_price": 36500.0,
-      "gross_yield_pct": 1.26,
-      "lat": 28.471143,
-      "lng": 77.5312609
-    },
-    {
       "locality": "E Block Sector 50",
       "buy_price": 32500000.0,
       "rent_price": 34000.0,
       "gross_yield_pct": 1.26,
       "lat": null,
       "lng": null
+    },
+    {
+      "locality": "Sector 121",
+      "buy_price": 34700000.0,
+      "rent_price": 36500.0,
+      "gross_yield_pct": 1.26,
+      "lat": 28.471143,
+      "lng": 77.5312609
     },
     {
       "locality": "Sector 52",
@@ -12622,20 +12622,20 @@
       "lng": 77.3689065
     },
     {
-      "locality": "Sector 63",
-      "buy_price": 200000000.0,
-      "rent_price": 200000.0,
-      "gross_yield_pct": 1.2,
-      "lat": 28.6120749,
-      "lng": 77.3778122
-    },
-    {
       "locality": "Sector 26",
       "buy_price": 42500000.0,
       "rent_price": 42500.0,
       "gross_yield_pct": 1.2,
       "lat": 28.5794656,
       "lng": 77.3351225
+    },
+    {
+      "locality": "Sector 63",
+      "buy_price": 200000000.0,
+      "rent_price": 200000.0,
+      "gross_yield_pct": 1.2,
+      "lat": 28.6120749,
+      "lng": 77.3778122
     },
     {
       "locality": "Sector 55",
@@ -12694,20 +12694,20 @@
       "lng": 77.3777793
     },
     {
-      "locality": "D Block Sector 63",
-      "buy_price": 174000000.0,
-      "rent_price": 130000.0,
-      "gross_yield_pct": 0.9,
-      "lat": 28.460509,
-      "lng": 77.5358738
-    },
-    {
       "locality": "Sector 46",
       "buy_price": 60000000.0,
       "rent_price": 45000.0,
       "gross_yield_pct": 0.9,
       "lat": 28.5521627,
       "lng": 77.3606057
+    },
+    {
+      "locality": "D Block Sector 63",
+      "buy_price": 174000000.0,
+      "rent_price": 130000.0,
+      "gross_yield_pct": 0.9,
+      "lat": 28.460509,
+      "lng": 77.5358738
     },
     {
       "locality": "H Block Sector 63",
@@ -12750,20 +12750,20 @@
       "lng": 77.5358738
     },
     {
-      "locality": "Block A Sector 47",
-      "buy_price": 40500000.0,
-      "rent_price": 26500.0,
-      "gross_yield_pct": 0.79,
-      "lat": null,
-      "lng": null
-    },
-    {
       "locality": "G Block Sector 63",
       "buy_price": 91500000.0,
       "rent_price": 60000.0,
       "gross_yield_pct": 0.79,
       "lat": 28.5701239,
       "lng": 77.3240992
+    },
+    {
+      "locality": "Block A Sector 47",
+      "buy_price": 40500000.0,
+      "rent_price": 26500.0,
+      "gross_yield_pct": 0.79,
+      "lat": null,
+      "lng": null
     },
     {
       "locality": "Block A Sector 59",
@@ -12798,20 +12798,20 @@
       "lng": null
     },
     {
-      "locality": "E Block Sector 63",
-      "buy_price": 115000000.0,
-      "rent_price": 70000.0,
-      "gross_yield_pct": 0.73,
-      "lat": null,
-      "lng": null
-    },
-    {
       "locality": "Block G Sector 44",
       "buy_price": 180000000.0,
       "rent_price": 110000.00000000001,
       "gross_yield_pct": 0.73,
       "lat": 28.5701239,
       "lng": 77.3240992
+    },
+    {
+      "locality": "E Block Sector 63",
+      "buy_price": 115000000.0,
+      "rent_price": 70000.0,
+      "gross_yield_pct": 0.73,
+      "lat": null,
+      "lng": null
     },
     {
       "locality": "Sector 36",
@@ -12846,17 +12846,17 @@
       "lng": 77.5298849
     },
     {
-      "locality": "C Block Sector 63",
-      "buy_price": 160000000.0,
-      "rent_price": 90000.0,
+      "locality": "Block B Sector 6",
+      "buy_price": 79000000.0,
+      "rent_price": 45000.0,
       "gross_yield_pct": 0.68,
       "lat": 28.6092332,
       "lng": 77.3471077
     },
     {
-      "locality": "Block B Sector 6",
-      "buy_price": 79000000.0,
-      "rent_price": 45000.0,
+      "locality": "C Block Sector 63",
+      "buy_price": 160000000.0,
+      "rent_price": 90000.0,
       "gross_yield_pct": 0.68,
       "lat": 28.6092332,
       "lng": 77.3471077
@@ -12910,20 +12910,20 @@
       "lng": 77.5307089
     },
     {
-      "locality": "Sector 12",
-      "buy_price": 78500000.0,
-      "rent_price": 33000.0,
-      "gross_yield_pct": 0.5,
-      "lat": 28.5951184,
-      "lng": 77.3384862
-    },
-    {
       "locality": "Noida Sector 15 Metro",
       "buy_price": 120000000.0,
       "rent_price": 50000.0,
       "gross_yield_pct": 0.5,
       "lat": null,
       "lng": null
+    },
+    {
+      "locality": "Sector 12",
+      "buy_price": 78500000.0,
+      "rent_price": 33000.0,
+      "gross_yield_pct": 0.5,
+      "lat": 28.5951184,
+      "lng": 77.3384862
     }
   ],
   "supply_trend": [

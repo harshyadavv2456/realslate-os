@@ -1,6 +1,6 @@
 {
   "city": "hyderabad",
-  "computed_at": "2026-12-08T02:14:51.370378",
+  "computed_at": "2026-12-10T03:17:11.222109",
   "summary": {
     "total_listings": 36262.0,
     "total_localities": 1182.0,
@@ -23536,20 +23536,20 @@
       "lng": 78.5610095
     },
     {
-      "locality": "Nizampet",
-      "buy_price": 7500000.0,
-      "rent_price": 30000.0,
-      "gross_yield_pct": 4.8,
-      "lat": 17.5083951,
-      "lng": 78.3854192
-    },
-    {
       "locality": "Botanical Garden Road",
       "buy_price": 11500000.0,
       "rent_price": 46000.0,
       "gross_yield_pct": 4.8,
       "lat": 17.4555018,
       "lng": 78.3639955
+    },
+    {
+      "locality": "Nizampet",
+      "buy_price": 7500000.0,
+      "rent_price": 30000.0,
+      "gross_yield_pct": 4.8,
+      "lat": 17.5083951,
+      "lng": 78.3854192
     },
     {
       "locality": "Gandhi Nagar Kavadiguda",
@@ -23808,20 +23808,20 @@
       "lng": 78.5096979
     },
     {
-      "locality": "Old Bowenpally",
-      "buy_price": 7000000.0,
-      "rent_price": 21000.0,
-      "gross_yield_pct": 3.6,
-      "lat": 17.4772245,
-      "lng": 78.4849389
-    },
-    {
       "locality": "Mayuri Nagar Miyapur",
       "buy_price": 9000000.0,
       "rent_price": 27000.0,
       "gross_yield_pct": 3.6,
       "lat": 17.5116535,
       "lng": 78.3676991
+    },
+    {
+      "locality": "Old Bowenpally",
+      "buy_price": 7000000.0,
+      "rent_price": 21000.0,
+      "gross_yield_pct": 3.6,
+      "lat": 17.4772245,
+      "lng": 78.4849389
     },
     {
       "locality": "Kukatpally",
@@ -23880,20 +23880,20 @@
       "lng": 78.5407976
     },
     {
-      "locality": "Nallagandla Tellapur Road",
-      "buy_price": 13500000.0,
-      "rent_price": 35000.0,
-      "gross_yield_pct": 3.11,
-      "lat": 17.4745821,
-      "lng": 78.2991398
-    },
-    {
       "locality": "Sainikpuri",
       "buy_price": 11000000.0,
       "rent_price": 28500.0,
       "gross_yield_pct": 3.11,
       "lat": 17.4892154,
       "lng": 78.5424889
+    },
+    {
+      "locality": "Nallagandla Tellapur Road",
+      "buy_price": 13500000.0,
+      "rent_price": 35000.0,
+      "gross_yield_pct": 3.11,
+      "lat": 17.4745821,
+      "lng": 78.2991398
     },
     {
       "locality": "Huda Layout Nalagandla",

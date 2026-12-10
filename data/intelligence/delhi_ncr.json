@@ -1,6 +1,6 @@
 {
   "city": "delhi ncr",
-  "computed_at": "2026-12-08T02:14:50.698300",
+  "computed_at": "2026-12-10T03:17:10.667410",
   "summary": {
     "total_listings": 33346.0,
     "total_localities": 941.0,
@@ -19575,6 +19575,14 @@
       "lng": null
     },
     {
+      "locality": "Nirman Vihar Preet Vihar New",
+      "buy_price": 30000000.0,
+      "rent_price": 80000.0,
+      "gross_yield_pct": 3.2,
+      "lat": null,
+      "lng": null
+    },
+    {
       "locality": "West End Colony New",
       "buy_price": 299700000.0,
       "rent_price": 800000.0,
@@ -19597,14 +19605,6 @@
       "gross_yield_pct": 3.2,
       "lat": 28.669427,
       "lng": 77.1280011
-    },
-    {
-      "locality": "Nirman Vihar Preet Vihar New",
-      "buy_price": 30000000.0,
-      "rent_price": 80000.0,
-      "gross_yield_pct": 3.2,
-      "lat": null,
-      "lng": null
     },
     {
       "locality": "Vasant Vihar New",
@@ -19687,6 +19687,14 @@
       "lng": 77.0666248
     },
     {
+      "locality": "Rk Puram New",
+      "buy_price": 49000000.0,
+      "rent_price": 110000.00000000001,
+      "gross_yield_pct": 2.69,
+      "lat": 28.5617106,
+      "lng": 77.1807649
+    },
+    {
       "locality": "Okhla Phase 2 New",
       "buy_price": 102750000.0,
       "rent_price": 229999.99999999997,
@@ -19701,14 +19709,6 @@
       "gross_yield_pct": 2.69,
       "lat": null,
       "lng": null
-    },
-    {
-      "locality": "Rk Puram New",
-      "buy_price": 49000000.0,
-      "rent_price": 110000.00000000001,
-      "gross_yield_pct": 2.69,
-      "lat": 28.5617106,
-      "lng": 77.1807649
     },
     {
       "locality": "New",
@@ -19783,20 +19783,20 @@
       "lng": 77.2052239
     },
     {
-      "locality": "Rajouri Garden New",
-      "buy_price": 35000000.0,
-      "rent_price": 70000.0,
-      "gross_yield_pct": 2.4,
-      "lat": 28.6174999,
-      "lng": 77.1114953
-    },
-    {
       "locality": "Subhash Nagar New",
       "buy_price": 20000000.0,
       "rent_price": 40000.0,
       "gross_yield_pct": 2.4,
       "lat": null,
       "lng": null
+    },
+    {
+      "locality": "Rajouri Garden New",
+      "buy_price": 35000000.0,
+      "rent_price": 70000.0,
+      "gross_yield_pct": 2.4,
+      "lat": 28.6174999,
+      "lng": 77.1114953
     },
     {
       "locality": "Okhla Phase 1 New",
@@ -19807,20 +19807,20 @@
       "lng": 77.3135343
     },
     {
-      "locality": "Janakpuri New",
-      "buy_price": 40000000.0,
-      "rent_price": 75000.0,
-      "gross_yield_pct": 2.25,
-      "lat": 28.6111367,
-      "lng": 77.1098303
-    },
-    {
       "locality": "Nangloi New",
       "buy_price": 3200000.0,
       "rent_price": 6000.0,
       "gross_yield_pct": 2.25,
       "lat": null,
       "lng": null
+    },
+    {
+      "locality": "Janakpuri New",
+      "buy_price": 40000000.0,
+      "rent_price": 75000.0,
+      "gross_yield_pct": 2.25,
+      "lat": 28.6111367,
+      "lng": 77.1098303
     },
     {
       "locality": "Palam Colony Palam New",
@@ -19895,20 +19895,20 @@
       "lng": null
     },
     {
-      "locality": "South Extension 2 New",
-      "buy_price": 120000000.0,
-      "rent_price": 180000.0,
-      "gross_yield_pct": 1.8,
-      "lat": 28.5178923,
-      "lng": 77.198161
-    },
-    {
       "locality": "Vijay Nagar New",
       "buy_price": 30000000.0,
       "rent_price": 45000.0,
       "gross_yield_pct": 1.8,
       "lat": 28.6826115,
       "lng": 77.2002135
+    },
+    {
+      "locality": "South Extension 2 New",
+      "buy_price": 120000000.0,
+      "rent_price": 180000.0,
+      "gross_yield_pct": 1.8,
+      "lat": 28.5178923,
+      "lng": 77.198161
     },
     {
       "locality": "Safdarjung Enclave New",
