@@ -1,6 +1,6 @@
 {
   "city": "nagpur",
-  "computed_at": "2026-12-10T03:17:12.799719",
+  "computed_at": "2026-12-13T04:37:57.534881",
   "summary": {
     "total_listings": 19252.0,
     "total_localities": 781.0,
@@ -16313,20 +16313,20 @@
       "lng": null
     },
     {
-      "locality": "South Ambazari Road",
-      "buy_price": 6000000.0,
-      "rent_price": 67500.0,
-      "gross_yield_pct": 13.5,
-      "lat": 21.1297454,
-      "lng": 79.0763592
-    },
-    {
       "locality": "Hajaripahad",
       "buy_price": 2000000.0,
       "rent_price": 22500.0,
       "gross_yield_pct": 13.5,
       "lat": null,
       "lng": null
+    },
+    {
+      "locality": "South Ambazari Road",
+      "buy_price": 6000000.0,
+      "rent_price": 67500.0,
+      "gross_yield_pct": 13.5,
+      "lat": 21.1297454,
+      "lng": 79.0763592
     },
     {
       "locality": "Surya Nagar",
@@ -16345,12 +16345,12 @@
       "lng": 79.0977229
     },
     {
-      "locality": "Ramtek",
-      "buy_price": 15000000.0,
-      "rent_price": 150000.0,
+      "locality": "Hudkeshwar Road",
+      "buy_price": 3000000.0,
+      "rent_price": 30000.0,
       "gross_yield_pct": 12.0,
-      "lat": 21.3935847,
-      "lng": 79.2999141
+      "lat": 21.1102206,
+      "lng": 79.1173141
     },
     {
       "locality": "Medical Chowk",
@@ -16361,12 +16361,12 @@
       "lng": null
     },
     {
-      "locality": "Hudkeshwar Road",
-      "buy_price": 3000000.0,
-      "rent_price": 30000.0,
+      "locality": "Ramtek",
+      "buy_price": 15000000.0,
+      "rent_price": 150000.0,
       "gross_yield_pct": 12.0,
-      "lat": 21.1102206,
-      "lng": 79.1173141
+      "lat": 21.3935847,
+      "lng": 79.2999141
     },
     {
       "locality": "Narsala Road",
@@ -16465,20 +16465,20 @@
       "lng": 78.9908833
     },
     {
-      "locality": "Vaishali Nagar",
-      "buy_price": 2500000.0,
-      "rent_price": 20000.0,
-      "gross_yield_pct": 9.6,
-      "lat": 21.1683258,
-      "lng": 79.1097002
-    },
-    {
       "locality": "Kalmeshwar",
       "buy_price": 22500000.0,
       "rent_price": 180000.0,
       "gross_yield_pct": 9.6,
       "lat": 21.2374393,
       "lng": 78.9081689
+    },
+    {
+      "locality": "Vaishali Nagar",
+      "buy_price": 2500000.0,
+      "rent_price": 20000.0,
+      "gross_yield_pct": 9.6,
+      "lat": 21.1683258,
+      "lng": 79.1097002
     },
     {
       "locality": "Reshim Bagh",
@@ -16545,20 +16545,20 @@
       "lng": null
     },
     {
-      "locality": "Wardha Road",
-      "buy_price": 5000000.0,
-      "rent_price": 30000.0,
-      "gross_yield_pct": 7.2,
-      "lat": 21.0905549,
-      "lng": 79.0647829
-    },
-    {
       "locality": "Darodkar Chowk",
       "buy_price": 9500000.0,
       "rent_price": 57000.0,
       "gross_yield_pct": 7.2,
       "lat": null,
       "lng": null
+    },
+    {
+      "locality": "Wardha Road",
+      "buy_price": 5000000.0,
+      "rent_price": 30000.0,
+      "gross_yield_pct": 7.2,
+      "lat": 21.0905549,
+      "lng": 79.0647829
     },
     {
       "locality": "Kamptee Road",
@@ -16625,20 +16625,20 @@
       "lng": null
     },
     {
-      "locality": "Gotal Pajri",
-      "buy_price": 2800000.0,
-      "rent_price": 15000.0,
-      "gross_yield_pct": 6.43,
-      "lat": null,
-      "lng": null
-    },
-    {
       "locality": "Nandanvan",
       "buy_price": 3360000.0,
       "rent_price": 18000.0,
       "gross_yield_pct": 6.43,
       "lat": 21.1375622,
       "lng": 79.1226825
+    },
+    {
+      "locality": "Gotal Pajri",
+      "buy_price": 2800000.0,
+      "rent_price": 15000.0,
+      "gross_yield_pct": 6.43,
+      "lat": null,
+      "lng": null
     },
     {
       "locality": "Hingna Road",
@@ -16697,20 +16697,20 @@
       "lng": 79.0825531
     },
     {
-      "locality": "Parvati Nagar",
-      "buy_price": 4000000.0,
-      "rent_price": 20000.0,
-      "gross_yield_pct": 6.0,
-      "lat": 21.1971686,
-      "lng": 79.143185
-    },
-    {
       "locality": "Lakadganj",
       "buy_price": 7000000.0,
       "rent_price": 35000.0,
       "gross_yield_pct": 6.0,
       "lat": null,
       "lng": null
+    },
+    {
+      "locality": "Parvati Nagar",
+      "buy_price": 4000000.0,
+      "rent_price": 20000.0,
+      "gross_yield_pct": 6.0,
+      "lat": 21.1971686,
+      "lng": 79.143185
     },
     {
       "locality": "Ambazari Garden",
@@ -16745,20 +16745,20 @@
       "lng": 79.4204664
     },
     {
-      "locality": "Katol",
-      "buy_price": 12500000.0,
-      "rent_price": 60000.0,
-      "gross_yield_pct": 5.76,
-      "lat": 21.2751818,
-      "lng": 78.5865696
-    },
-    {
       "locality": "Clark Town",
       "buy_price": 17500000.0,
       "rent_price": 84000.0,
       "gross_yield_pct": 5.76,
       "lat": null,
       "lng": null
+    },
+    {
+      "locality": "Katol",
+      "buy_price": 12500000.0,
+      "rent_price": 60000.0,
+      "gross_yield_pct": 5.76,
+      "lat": 21.2751818,
+      "lng": 78.5865696
     },
     {
       "locality": "Koradi",
@@ -16857,20 +16857,20 @@
       "lng": 79.078401
     },
     {
-      "locality": "Rajendra Nagar",
-      "buy_price": 7050000.0,
-      "rent_price": 30000.0,
-      "gross_yield_pct": 5.11,
-      "lat": 21.1178513,
-      "lng": 79.0216168
-    },
-    {
       "locality": "Seminary Hill",
       "buy_price": 4700000.0,
       "rent_price": 20000.0,
       "gross_yield_pct": 5.11,
       "lat": null,
       "lng": null
+    },
+    {
+      "locality": "Rajendra Nagar",
+      "buy_price": 7050000.0,
+      "rent_price": 30000.0,
+      "gross_yield_pct": 5.11,
+      "lat": 21.1178513,
+      "lng": 79.0216168
     },
     {
       "locality": "New Manish Nagar",
@@ -16913,17 +16913,17 @@
       "lng": null
     },
     {
-      "locality": "Ghogil",
-      "buy_price": 2500000.0,
-      "rent_price": 10000.0,
+      "locality": "Shambhu Nagar",
+      "buy_price": 3750000.0,
+      "rent_price": 15000.0,
       "gross_yield_pct": 4.8,
       "lat": null,
       "lng": null
     },
     {
-      "locality": "Shambhu Nagar",
-      "buy_price": 3750000.0,
-      "rent_price": 15000.0,
+      "locality": "Ghogil",
+      "buy_price": 2500000.0,
+      "rent_price": 10000.0,
       "gross_yield_pct": 4.8,
       "lat": null,
       "lng": null
@@ -17001,20 +17001,20 @@
       "lng": 79.1096776
     },
     {
-      "locality": "Gorewada",
-      "buy_price": 5500000.0,
-      "rent_price": 20000.0,
-      "gross_yield_pct": 4.36,
-      "lat": 21.1970185,
-      "lng": 79.0387387
-    },
-    {
       "locality": "Sahakar Nagar",
       "buy_price": 5500000.0,
       "rent_price": 20000.0,
       "gross_yield_pct": 4.36,
       "lat": 21.1027159,
       "lng": 79.0562336
+    },
+    {
+      "locality": "Gorewada",
+      "buy_price": 5500000.0,
+      "rent_price": 20000.0,
+      "gross_yield_pct": 4.36,
+      "lat": 21.1970185,
+      "lng": 79.0387387
     },
     {
       "locality": "Besa",
@@ -17177,20 +17177,20 @@
       "lng": 79.0675143
     },
     {
-      "locality": "Narendra Nagar Extension",
-      "buy_price": 6000000.0,
-      "rent_price": 18000.0,
-      "gross_yield_pct": 3.6,
-      "lat": null,
-      "lng": null
-    },
-    {
       "locality": "New Colony",
       "buy_price": 8000000.0,
       "rent_price": 24000.0,
       "gross_yield_pct": 3.6,
       "lat": 21.2383068,
       "lng": 79.0787982
+    },
+    {
+      "locality": "Narendra Nagar Extension",
+      "buy_price": 6000000.0,
+      "rent_price": 18000.0,
+      "gross_yield_pct": 3.6,
+      "lat": null,
+      "lng": null
     },
     {
       "locality": "Rahate Colony",
@@ -17233,20 +17233,20 @@
       "lng": 79.0638413
     },
     {
-      "locality": "Om Nagar",
-      "buy_price": 4750000.0,
-      "rent_price": 13750.0,
-      "gross_yield_pct": 3.47,
-      "lat": 21.1934337,
-      "lng": 79.1420719
-    },
-    {
       "locality": "Chandrakiran Nagar",
       "buy_price": 3200000.0,
       "rent_price": 9250.0,
       "gross_yield_pct": 3.47,
       "lat": null,
       "lng": null
+    },
+    {
+      "locality": "Om Nagar",
+      "buy_price": 4750000.0,
+      "rent_price": 13750.0,
+      "gross_yield_pct": 3.47,
+      "lat": 21.1934337,
+      "lng": 79.1420719
     },
     {
       "locality": "Laxmi Nagar",
@@ -17465,14 +17465,6 @@
       "lng": null
     },
     {
-      "locality": "Hiwari Nagar",
-      "buy_price": 11500000.0,
-      "rent_price": 25000.0,
-      "gross_yield_pct": 2.61,
-      "lat": null,
-      "lng": null
-    },
-    {
       "locality": "Arya Nagar",
       "buy_price": 5750000.0,
       "rent_price": 12500.0,
@@ -17481,20 +17473,20 @@
       "lng": 79.0558538
     },
     {
+      "locality": "Hiwari Nagar",
+      "buy_price": 11500000.0,
+      "rent_price": 25000.0,
+      "gross_yield_pct": 2.61,
+      "lat": null,
+      "lng": null
+    },
+    {
       "locality": "Great Nag Road",
       "buy_price": 14250000.0,
       "rent_price": 30000.0,
       "gross_yield_pct": 2.53,
       "lat": 21.1385454,
       "lng": 79.117824
-    },
-    {
-      "locality": "Isasani",
-      "buy_price": 5000000.0,
-      "rent_price": 10000.0,
-      "gross_yield_pct": 2.4,
-      "lat": null,
-      "lng": null
     },
     {
       "locality": "Manewada Square",
@@ -17511,6 +17503,14 @@
       "gross_yield_pct": 2.4,
       "lat": 21.4291813,
       "lng": 78.8509047
+    },
+    {
+      "locality": "Isasani",
+      "buy_price": 5000000.0,
+      "rent_price": 10000.0,
+      "gross_yield_pct": 2.4,
+      "lat": null,
+      "lng": null
     },
     {
       "locality": "Dattawadi",
